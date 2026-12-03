@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {planDay,planOverlap,dustEstimate} from '../lib/event-planner.mjs';
+const a={id:'a',name:'A',start:'2026-12-01',end:'2026-12-03',detail:'Shiny encounters'},b={...a,id:'b',name:'B',detail:'Stardust bonus'};
+test('daily inclusive range, priority and goals',()=>{assert.deepEqual(planDay([a,b],'2026-12-03',{b:2}).map(e=>e.id),['b','a']);assert.deepEqual(planDay([a,b],'2026-12-02',{},new Set(),'shiny').map(e=>e.id),['a']);assert.equal(planDay([a],'2026-12-04').length,0)});
+test('overlap distinguishes date-only and actual hours',()=>{assert.equal(planOverlap(a,b),'date');const x={...a,end:a.start,zone:'Asia/Tokyo',startTime:'10:00',endTime:'12:00'};assert.equal(planOverlap(x,{...x,startTime:'12:00',endTime:'13:00'}),'none');assert.equal(planOverlap(x,{...x,startTime:'11:00',endTime:'13:00'}),'time')});
+test('dust estimate validates assumptions',()=>{assert.equal(dustEstimate(100,50,3),15000);assert.equal(dustEstimate(100,-1,3),null);assert.equal(dustEstimate(100,50,0),null)});
