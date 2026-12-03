@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {activeOffers,inquiry} from '../lib/services-center.mjs';
+test('only approved current offers with real prices',()=>{const o={name:'Example',start:'2026-12-01',end:'2026-12-05',approved:true,php:100};assert.equal(activeOffers([o,{...o,approved:false},{...o,php:0}], '2026-12-05').length,1);assert.equal(activeOffers([o],'2026-12-06').length,0)});
+test('inquiry includes currency and event without claiming availability',()=>{assert.match(inquiry('Event assistance','USD','Raid Day'),/USD/);assert.match(inquiry('Event assistance','USD','Raid Day'),/Raid Day/);assert.match(inquiry('Event assistance','USD',''),/confirm availability/)});
