@@ -1,0 +1,17 @@
+{
+  "name": "AlfaMitsu Services Pokémon GO Tracker",
+  "short_name": "AlfaMitsu GO",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#06172f",
+  "theme_color": "#061936",
+  "icons": [
+    {
+      "src": "/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

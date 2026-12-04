@@ -1,0 +1,3 @@
+'use client';
+import {useEffect,useState} from 'react';
+export default function OfflineSupport(){const [offline,setOffline]=useState(false);useEffect(()=>{const sync=()=>setOffline(!navigator.onLine);sync();window.addEventListener('online',sync);window.addEventListener('offline',sync);if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('/sw.js').catch(()=>{});return()=>{window.removeEventListener('online',sync);window.removeEventListener('offline',sync)}},[]);return offline?<div role="status" className="bg-amber-950 p-2 text-center text-sm text-amber-100">Offline — live event updates and online tools may be unavailable.</div>:null}
