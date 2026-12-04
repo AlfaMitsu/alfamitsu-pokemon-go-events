@@ -5,7 +5,7 @@ import {Button} from '@/components/ui/button';import {Card} from '@/components/u
 import {CalendarDays,Swords,Zap,Coins,Dna,Skull,BarChart3,Menu,Search,ChevronLeft,ChevronRight,RefreshCw,ExternalLink,Bookmark} from 'lucide-react';
 import eventsJson from '@/lib/events.json';import postersJson from '@/lib/posters.json';import {sprite,fmt,coinEstimate,rankIV,rocket} from '@/lib/game';
 import {artworkUrl,lookupSpecies} from '@/lib/pokemon-images';
-const MyEventsPanel=dynamic(()=>import('@/components/events/MyEventsPanel'),{loading:()=> <p role="status" className="p-4 text-sky-200">Loading section…</p>});
+import MyEventsPanel from '@/components/events/MyEventsPanel';
 const EventIntelligencePanel=dynamic(()=>import('@/components/events/EventIntelligencePanel'),{loading:()=> <p role="status" className="p-4 text-sky-200">Loading section…</p>});
 const GBLCenter=dynamic(()=>import('@/components/battles/GBLCenter'),{loading:()=> <p role="status" className="p-4 text-sky-200">Loading section…</p>});
 const ServicesCenter=dynamic(()=>import('@/components/services/ServicesCenter'),{loading:()=> <p role="status" className="p-4 text-sky-200">Loading section…</p>});
