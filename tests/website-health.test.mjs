@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {checkWebsite,releaseEntries,targets} from '../lib/website-health.mjs';
+test('health detects HTTP and content type failures',async()=>{const rows=await checkWebsite(async url=>new Response('x',{status:url.endsWith('/logo.png')?404:200,headers:{'content-type':'text/html'}}));assert.equal(rows.length,targets.length);assert.equal(rows[0].ok,true);assert.equal(rows.find(x=>x.path==='/api/changelog').ok,false);assert.equal(rows.find(x=>x.path==='/logo.png').ok,false)});
+test('network failure is reported',async()=>{assert.ok((await checkWebsite(async()=>{throw Error('offline')})).every(x=>!x.ok&&x.status===null))});
+test('release list excludes maintenance commits and caps at ten',()=>{const c=message=>({sha:'a',commit:{message}});assert.equal(releaseEntries([c('docs: notes'),...Array.from({length:12},()=>c('feat: new'))]).length,10);assert.equal(releaseEntries([c('test: check')]).length,0)});

@@ -1,5 +1,6 @@
 'use client';
 import {useEffect,useMemo,useState} from 'react';
+import WebsiteHealthPanel from './WebsiteHealthPanel';
 import EventMonitorPanel from '@/components/admin/EventMonitorPanel';
 import ScheduleAuditPanel from '@/components/admin/ScheduleAuditPanel';
 import DiscoveryPanel from '@/components/admin/DiscoveryPanel';
@@ -114,7 +115,8 @@ export default function QualityDashboard(){
 <PosterReviewPanel/>
       <DiscoveryPanel/>
       <ScheduleAuditPanel/>
-      <EventMonitorPanel/>
+      <WebsiteHealthPanel/>
+<EventMonitorPanel/>
       <section className="rounded-xl border border-sky-900 bg-slate-900/60 p-4 space-y-3" aria-label="Remote image health">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div><h2 className="text-lg font-semibold">Remote poster health</h2><p className="mt-1 text-sm text-slate-300">Optional owner-only check of allowlisted external poster URLs referenced by saved event records.</p></div>
