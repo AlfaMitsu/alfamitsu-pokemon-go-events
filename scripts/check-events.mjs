@@ -8,5 +8,6 @@ const result=runQualityAudit(events,posters,localExists);
 fs.writeFileSync('lib/quality-report.json',JSON.stringify({...result,checkedAt:new Date().toISOString(),externalUrlsChecked:false},null,2)+String.fromCharCode(10));
 console.log('Event & artwork audit:',JSON.stringify(result.summary));
 for(const issue of result.issues.filter(issue=>issue.severity==='error').slice(0,60)) console.error('[ERROR] '+issue.code+' '+(issue.eventId||'')+': '+issue.message);
+for(const issue of result.issues.filter(issue=>issue.severity==='warning')) console.warn('[WARNING] '+issue.code+' '+(issue.eventId||'')+': '+issue.message);
 if(result.summary.errors) process.exit(1);
 console.log('All blocking integrity checks passed. Advisory findings: '+result.summary.warnings+' warnings, '+result.summary.info+' informational.');

@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {weeklyEventCategory,isRegionalWeeklyEvent} from '../lib/weekly-calendar.mjs';import {filterIntelligence} from '../lib/event-intelligence.mjs';import {runQualityAudit} from '../lib/quality-core.mjs';
+const e={id:'gbl',name:'GO Battle League',category:'pvp',region:'Global',zone:'America/Los_Angeles',start:'2026-12-01',end:'2026-12-08'};
+test('global reference timezone is not regional',()=>{assert.equal(isRegionalWeeklyEvent(e),false);assert.equal(filterIntelligence([e],{area:'global'},'2026-12-06').length,1);assert.equal(filterIntelligence([e],{area:'regional'},'2026-12-06').length,0)});
+test('supported categories are recognized',()=>{assert.equal(weeklyEventCategory(e),'GO Battle League');assert.equal(runQualityAudit([e,{...e,id:'cd',category:'community-day'},{...e,id:'max',category:'max-battle'}],{}).summary.warnings,0)});
