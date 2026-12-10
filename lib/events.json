@@ -4926,16 +4926,19 @@
   },
   {
     "id": "event-champions-celebration-dec2026",
-    "name": "Pokémon Champions Celebration (Unconfirmed)",
+    "name": "Pokémon Champions Celebration Event",
     "start": "2026-12-08",
     "end": "2026-12-14",
     "category": "event",
-    "detail": "UNCONFIRMED / DATAMINED: The proposed Champions Celebration and December 8–14 dates have not received an official Pokémon GO announcement. Featured Pokémon and bonuses are unverified.",
-    "source": "https://pogo.nerfplz.com/news/2026-11/",
-    "confirmation": "unconfirmed",
-    "poster": "/posters/event-champions-celebration-dec2026.svg",
-    "posterType": "custom",
-    "posterNote": "Unconfirmed event; illustrative concept poster only. No featured encounters are confirmed."
+    "detail": "Local time. Increased Kecleon encounters; GO Pass milestones grant 7× transporter energy, double catch Candy and 3,000 extra raid XP. Deluxe grants up to two free raid passes daily. Rewards expire December 16 at 8 PM.",
+    "source": "https://pokemongo.com/news/pokemon-champions-celebration-event-2026",
+    "confirmation": "confirmed",
+    "poster": "/api/event-poster?id=event-champions-celebration-dec2026",
+    "posterType": "generated",
+    "posterNote": "Generated event summary; official announcement linked.",
+    "region": "Global",
+    "startTime": "10:00",
+    "endTime": "20:00"
   },
   {
     "id": "ev049",
@@ -5003,16 +5006,19 @@
   },
   {
     "id": "event-clone-special-raid-day-dec2026",
-    "name": "Clone Special Raid Day (Unconfirmed)",
+    "name": "Clone Special Raid Day",
     "start": "2026-12-19",
     "end": "2026-12-19",
     "category": "event",
-    "detail": "UNCONFIRMED / DATAMINED: Possible Clone Special Raid Day. No official confirmation of the December 19 date, raid bosses, times or rewards. Do not present Clone or Armored Mewtwo as confirmed.",
-    "source": "https://outputlag.com/news/pokemon-gos-clone-pokemon-may-return-december-19-after-six-years-a-new-datamine-claims/",
-    "confirmation": "unconfirmed",
-    "poster": "/posters/event-clone-special-raid-day-dec2026.svg",
-    "posterType": "custom",
-    "posterNote": "Unconfirmed event; illustrative concept poster only. No featured encounters are confirmed."
+    "detail": "All-day local event. Clone Pikachu and Clone Venusaur, Charizard and Blastoise raids approximately 6 AM–9 PM, excluding 2–5 PM when Armored Mewtwo appears with Psystrike. No shiny forms available. Up to six free raid passes; optional US$4.99 ticket.",
+    "source": "https://pokemongo.com/news/clone-special-raid-day-2026",
+    "confirmation": "confirmed",
+    "poster": "/api/event-poster?id=event-clone-special-raid-day-dec2026",
+    "posterType": "generated",
+    "posterNote": "Generated event summary; official announcement linked.",
+    "region": "Global",
+    "startTime": "00:00",
+    "endTime": "23:59"
   },
   {
     "id": "schedule-2026-12-19-raid-day",

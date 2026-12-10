@@ -32,7 +32,7 @@ const TZ_OPTIONS=[{value:'device',label:'My device timezone'},{value:'Asia/Manil
 const regionLabels:Record<string,string>={'Asia/Manila':'Philippines','Asia/Singapore':'Singapore','Asia/Tokyo':'Japan','Asia/Taipei':'Taiwan','Asia/Bangkok':'Thailand','Asia/Hong_Kong':'Hong Kong','Asia/Seoul':'South Korea','Asia/Kolkata':'India','Asia/Jakarta':'Indonesia','America/Mexico_City':'Mexico City / Mexico','America/Los_Angeles':'US Pacific','America/Denver':'US Mountain','Europe/London':'United Kingdom','Location-specific / see source':'Location-specific'};
 function eventAreaLabel(e:Event){return e.region?.toLowerCase()==='global'?'Global':e.zone?(regionLabels[e.zone]||e.zone.replace(/_/g,' ').replace(/^.*\//,'')):'Global'}
 function hasVenueTimeZone(e:Event){if(!e.zone)return false;try{new Intl.DateTimeFormat('en-US',{timeZone:e.zone});return true}catch{return false}}
-const isUnconfirmedEvent=(e:Event)=>/unconfirmed|datamine|tba/i.test(e.name+' '+(e.detail||''))||(e as Event&{confirmation?:string}).confirmation==='unconfirmed';
+const isUnconfirmedEvent=isUnconfirmedWeeklyEvent;
 const eventGroup=weeklyEventCategory;
 const artworkQuality=(name:string)=>/wearing|costume|scarf|afro|jacket|hat|pikachu.*saree|pok[eé]xciting/i.test(name)?'Costume artwork if available; otherwise base Pokémon artwork':'Pokémon artwork';
 const eventIcsDate=(date:string,time:string)=>date.replace(/-/g,'')+'T'+time.replace(':','')+'00';
