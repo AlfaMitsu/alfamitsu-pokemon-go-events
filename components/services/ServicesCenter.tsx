@@ -7,6 +7,7 @@ type Review={id:string;approved:boolean;quote:string;displayName:string};
 export default function ServicesCenter({events}:{events:E[]}){
  const [date,setDate]=useState(''),[currency,setCurrency]=useState('PHP'),[service,setService]=useState('Event assistance inquiry'),[event,setEvent]=useState(''),[notice,setNotice]=useState('');
  useEffect(()=>{const tick=()=>{const d=new Date();setDate(d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'))};tick();const id=setInterval(tick,60000);return()=>clearInterval(id)},[]);
+ useEffect(()=>setNotice(''),[currency,service,event]);
  const offers=date?activeOffers(catalog.offers as Offer[],date):[];const reviews=(catalog.reviews as Review[]).filter(r=>r.approved===true);
  const current=events.filter(e=>date&&e.start<=date&&e.end>=date).sort((a,b)=>a.name.localeCompare(b.name));
  const field='w-full rounded-lg border border-sky-700 bg-[#06162e] p-3 text-white';

@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import {activeOffers} from '../lib/services-center.mjs';
+const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
+test('invalid secondary currency cannot be displayed',()=>{const o={approved:true,name:'Offer',start:'2026-12-01',end:'2026-12-31',php:100,usd:-1};assert.equal(activeOffers([o],'2026-12-11')[0].usd,undefined);assert.equal(activeOffers([{...o,start:'2026-02-30'}],'2026-12-11').length,0)});
+test('event list shares regional classification and refreshes status',()=>{const s=read('app/page.tsx');assert.ok(s.includes("regionFilter==='global'&&isRegionalWeeklyEvent(e)"));assert.ok(s.includes('dateFrom,dateTo,statusNow]'));assert.ok(!s.includes('Daily ${prettyTime(e.startTime)}'))});
