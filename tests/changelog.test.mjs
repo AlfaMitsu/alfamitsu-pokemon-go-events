@@ -1,3 +1,4 @@
 import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';
-test('homepage changelog renders at most 10 entries',()=>{const s=readFileSync(new URL('../app/page.tsx',import.meta.url),'utf8');assert.match(s,/changelog\.length\?changelog:RECENT_CHANGELOG\)\.slice\(0,10\)/)});
-test('changelog API reads recent main commits for filtered releases',()=>{const s=readFileSync(new URL('../app/api/changelog/route.ts',import.meta.url),'utf8');assert.match(s,/commits\?sha=main&per_page=50/);assert.match(s,/revalidate:3600/)});
+const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
+test('homepage changelog renders at most 10 player-facing entries',()=>{assert.match(read('app/page.tsx'),/changelog\.length\?changelog:publicUpdates\)\.slice\(0,10\)/)});
+test('changelog API serves release-bundled player updates rather than raw commits',()=>{const s=read('app/api/changelog/route.ts');assert.match(s,/public-updates\.json/);assert.match(s,/updates\.slice\(0,10\)/);assert.doesNotMatch(s,/api\.github\.com|Repository update/);const entries=JSON.parse(read('lib/public-updates.json'));assert.ok(entries.length>0&&entries.length<=10);for(const e of entries){assert.ok(e.title&&e.detail);assert.doesNotMatch(e.title+' '+e.detail,/Repository update|GitHub commit|\bcommit [a-f0-9]{7,40}\b/i)}});
