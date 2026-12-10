@@ -1,3 +1,4 @@
+import publicUpdates from '@/lib/public-updates.json';
 "use client";
 import dynamic from "next/dynamic";
 import React,{useEffect,useMemo,useState} from 'react';
@@ -262,7 +263,7 @@ function RocketTool(){const [query,setQuery]=useState('');const list=rocket.filt
  <div className="grid gap-3 lg:grid-cols-2">{list.map(x=><div key={x.title} className="rounded-xl border border-sky-900 bg-slate-950/30 p-4"><div className="flex items-center gap-3"><img className="h-16 w-16 shrink-0 rounded-xl border border-sky-800 bg-slate-900" alt={x.title+' illustrated portrait'} src={x.title==='Giovanni'?'https://cdn.leekduck.com/assets/img/rocket/boss-giovanni.png':['Cliff','Arlo','Sierra'].includes(x.title)?'https://cdn.leekduck.com/assets/img/rocket/leader-'+x.title.toLowerCase()+'.png':'https://cdn.leekduck.com/assets/img/rocket/'+(x.title==='Normal Grunt'||x.title==='Water Grunt'||x.title==='Grass Grunt'||x.title==='Ground Grunt'?'male-grunt':'female-grunt')+'.png'} onError={e=>{e.currentTarget.onerror=null;e.currentTarget.src=x.title==='Giovanni'?'/rocket/giovanni.svg':x.taunt==='Leader'?'/rocket/leader.svg':'/rocket/grunt.svg'}}/><div><h3 className="font-bold">{x.title}</h3><p className="muted text-xs">{x.taunt}</p></div></div><div className="mt-3"><strong className="text-xs text-sky-200">Possible opponents</strong><div className="mt-2 grid grid-cols-3 gap-2">{x.pokemon.map((slot,i)=><div key={i} className="space-y-1 rounded-lg border border-sky-900 p-2"><p className="text-xs text-sky-300">Slot {i+1}</p>{slot.includes('(varies)')?<p className="text-xs">Not confirmed for this slot; consult source</p>:slot.split(/\s*\/\s*/).map(n=><div key={n} className="flex items-center gap-1"><img className={`h-12 w-12 object-contain ${/^Shadow\s+/i.test(n)?'shadowmon':''}`} alt={n} loading="lazy" decoding="async" src={'/api/pokemon-image?name='+encodeURIComponent(n.replace(/^Shadow /,''))}/><span className={`text-xs ${/^Shadow\s+/i.test(n)?'shadowlabel':''}`}>{n}</span></div>)}</div>)}</div></div><div className="mt-3"><strong className="text-xs text-sky-200">Suggested counter lineup</strong><div className="mt-2 grid grid-cols-3 gap-2">{x.counters.map(n=><PokemonPic name={n} key={n} small/>)}</div></div></div>)}</div></Card>}
 
 function HomeHub(){
- const [changelog,setChangelog]=useState<{title:string;detail:string}[]>(RECENT_CHANGELOG);useEffect(()=>{let active=true;fetch('/api/changelog',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(active&&Array.isArray(j?.entries)&&j.entries.length)setChangelog(j.entries.slice(0,10))}).catch(()=>{});return()=>{active=false}},[]);
+ const [changelog,setChangelog]=useState<{title:string;detail:string}[]>(publicUpdates);useEffect(()=>{let active=true;fetch('/api/changelog',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(active&&Array.isArray(j?.entries)&&j.entries.length)setChangelog(j.entries.slice(0,10))}).catch(()=>{});return()=>{active=false}},[]);
  const [feedbackType,setFeedbackType]=useState('Feature suggestion');
  const [feedback,setFeedback]=useState('');
  const [copied,setCopied]=useState(false);
@@ -279,9 +280,9 @@ function HomeHub(){
    <div className="pointer-events-none absolute -right-16 -top-24 h-72 w-72 rounded-full border-[38px] border-sky-400/10"/>
   </section>
   <section aria-labelledby="whats-new" className="space-y-3">
-   <div><h2 id="whats-new" className="text-2xl font-bold">Website Updates & Changelog</h2><p className="muted text-sm">Latest 10 qualifying repository updates, newest first. Synced from GitHub when available; a commit is not proof of production deployment.</p></div>
+   <div><h2 id="whats-new" className="text-2xl font-bold">Website Updates & Changelog</h2><p className="muted text-sm">Latest event announcements, schedule changes and useful website improvements.</p></div>
    <div className="grid gap-3 md:grid-cols-2">
-    {(changelog.length?changelog:RECENT_CHANGELOG).slice(0,10).map(item=><Card key={item.title} className="space-y-2"><h3 className="font-semibold">{item.title}</h3><p className="muted text-sm leading-6">{item.detail}</p></Card>)}
+    {(changelog.length?changelog:publicUpdates).slice(0,10).map(item=><Card key={item.title} className="space-y-2"><h3 className="font-semibold">{item.title}</h3><p className="muted text-sm leading-6">{item.detail}</p></Card>)}
    </div>
   </section>
   <section aria-labelledby="services" className="space-y-3">

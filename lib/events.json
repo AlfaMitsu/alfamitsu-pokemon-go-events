@@ -5059,13 +5059,14 @@
     "end": "2027-01-02",
     "name": "Treecko Community Day Classic",
     "category": "community-day",
-    "detail": "Schedule supplied by AlfaMitsu Services. Exact local start/end times, bonuses, and any unannounced featured Pokémon are not yet specified; check official event details before planning.",
-    "source": null,
+    "detail": "January 2 Community Day Classic date officially announced. Treecko is datamined, not officially confirmed; featured species may change.",
+    "source": "https://pogo.nerfplz.com/news/",
     "poster": "/api/event-poster?id=schedule-2027-01-02-treecko-community-day-classic",
     "posterType": "custom",
     "featuredPokemon": [
       "Treecko"
-    ]
+    ],
+    "confirmation": "unconfirmed"
   },
   {
     "id": "schedule-2027-01-09-super-mega-raid-day",
@@ -5113,10 +5114,11 @@
     "featuredPokemon": [
       "Charcadet"
     ],
-    "detail": "January 16, 2027 Community Day featuring Charcadet, according to the user-supplied schedule. Local event hours and bonuses have not been confirmed.",
+    "detail": "January 16 Community Day date officially announced. Charcadet is user-reported and unverified; featured species may change.",
     "source": null,
     "poster": "/api/event-poster?id=schedule-2027-01-16-charcadet-community-day",
-    "posterType": "custom"
+    "posterType": "custom",
+    "confirmation": "unconfirmed"
   },
   {
     "id": "schedule-2027-01-16-community-day",
@@ -5124,10 +5126,11 @@
     "end": "2027-01-16",
     "name": "Community Day",
     "category": "community-day",
-    "detail": "Schedule supplied by AlfaMitsu Services. Exact local start/end times, bonuses, and any unannounced featured Pokémon are not yet specified; check official event details before planning.",
-    "source": null,
+    "detail": "Official Community Day date; featured Pokémon not yet officially announced. See the separate unconfirmed species report only as speculation.",
+    "source": "https://pokemongo.com/seasons/daydream-destinations",
     "poster": "/api/event-poster?id=schedule-2027-01-16-community-day",
-    "posterType": "custom"
+    "posterType": "custom",
+    "confirmation": "confirmed"
   },
   {
     "id": "schedule-2027-01-23-max-battle-day",
@@ -5238,7 +5241,8 @@
       "Shiny Poipole"
     ],
     "poster": "/api/event-poster?id=schedule-2027-02-27-go-tour-alola-masterwork-poipole",
-    "posterType": "custom"
+    "posterType": "custom",
+    "confirmation": "unconfirmed"
   },
   {
     "id": "schedule-2027-02-27-go-tour-alola-global",
@@ -5247,13 +5251,15 @@
     "name": "Pokémon GO Tour: Alola — Global",
     "category": "event",
     "endTime": "18:00",
-    "detail": "Global GO Tour: Alola, February 27–28, 2027, ending at 6:00 PM February 28 according to the supplied schedule. Start time and event mechanics not provided; times are local unless officially specified otherwise.",
-    "source": null,
+    "detail": "February 27–28, 10 AM–6 PM local daily. Free participation; optional ticket includes increased shiny chance, double Incense duration and up to nine free raid passes per day. All trainers: six special trades daily and half trade Stardust.",
+    "source": "https://www.pokemongo.com/en/gotour/global",
     "poster": "/api/event-poster?id=schedule-2027-02-27-go-tour-alola-global",
     "posterType": "custom",
     "featuredPokemon": [
       "Poipole"
-    ]
+    ],
+    "confirmation": "confirmed",
+    "startTime": "10:00"
   },
   {
     "id": "ev058",
@@ -6097,12 +6103,13 @@
     "start": "2026-12-01",
     "end": "2027-03-01",
     "detail": "New season; seasonal GO Pass milestones and GO Tour: Alola.",
-    "source": "https://pokemongo.com/en/seasons/daydream-destinations",
+    "source": "https://pokemongo.com/seasons/daydream-destinations",
     "category": "event",
     "poster": "/api/event-poster?id=daydream-destinations-season",
     "posterType": "generated",
     "startTime": "10:00",
-    "endTime": "10:00"
+    "endTime": "10:00",
+    "confirmation": "confirmed"
   },
   {
     "id": "gbl-mega-edition-dec-2026",
@@ -6216,7 +6223,9 @@
     "category": "raid",
     "poster": "/api/event-poster?id=shadow-dialga-dec-2026",
     "posterType": "generated",
-    "confirmation": "confirmed"
+    "confirmation": "confirmed",
+    "startTime": "06:00",
+    "endTime": "22:00"
   },
   {
     "id": "regidrago-raid-hour-dec-02",
@@ -6320,7 +6329,9 @@
     "confirmation": "confirmed",
     "region": "Global",
     "poster": "/api/event-poster?id=raid-five-2026-12-09",
-    "posterType": "generated"
+    "posterType": "generated",
+    "startTime": "06:00",
+    "endTime": "22:00"
   },
   {
     "id": "raid-mega-2026-12-09",
@@ -6336,7 +6347,9 @@
     "posterType": "generated",
     "featuredPokemon": [
       "Mega Gengar"
-    ]
+    ],
+    "startTime": "06:00",
+    "endTime": "22:00"
   },
   {
     "id": "raid-hour-2026-12-09",
@@ -6364,7 +6377,9 @@
     "confirmation": "confirmed",
     "region": "Global",
     "poster": "/api/event-poster?id=raid-five-2026-12-16",
-    "posterType": "generated"
+    "posterType": "generated",
+    "startTime": "06:00",
+    "endTime": "22:00"
   },
   {
     "id": "raid-mega-2026-12-16",
@@ -6380,7 +6395,9 @@
     "posterType": "generated",
     "featuredPokemon": [
       "Mega Skarmory"
-    ]
+    ],
+    "startTime": "06:00",
+    "endTime": "22:00"
   },
   {
     "id": "raid-hour-2026-12-16",
@@ -6408,7 +6425,9 @@
     "confirmation": "confirmed",
     "region": "Global",
     "poster": "/api/event-poster?id=raid-five-2026-12-23",
-    "posterType": "generated"
+    "posterType": "generated",
+    "startTime": "06:00",
+    "endTime": "22:00"
   },
   {
     "id": "raid-mega-2026-12-23",
@@ -6424,7 +6443,9 @@
     "posterType": "generated",
     "featuredPokemon": [
       "Mega Glalie"
-    ]
+    ],
+    "startTime": "06:00",
+    "endTime": "22:00"
   },
   {
     "id": "raid-hour-2026-12-23",
@@ -6452,7 +6473,9 @@
     "confirmation": "confirmed",
     "region": "Global",
     "poster": "/api/event-poster?id=raid-five-2026-12-30",
-    "posterType": "generated"
+    "posterType": "generated",
+    "startTime": "06:00",
+    "endTime": "22:00"
   },
   {
     "id": "raid-mega-2026-12-30",
@@ -6468,7 +6491,9 @@
     "posterType": "generated",
     "featuredPokemon": [
       "Mega Falinks"
-    ]
+    ],
+    "startTime": "06:00",
+    "endTime": "22:00"
   },
   {
     "id": "raid-hour-2026-12-30",
@@ -6665,5 +6690,31 @@
     "posterType": "generated",
     "startTime": "18:00",
     "endTime": "19:00"
+  },
+  {
+    "id": "tour-alola-kaohsiung-2027",
+    "name": "GO Tour: Alola — Kaohsiung",
+    "zone": "Asia/Taipei",
+    "start": "2027-02-19",
+    "end": "2027-02-21",
+    "category": "event",
+    "confirmation": "confirmed",
+    "source": "https://www.pokemongo.com/news/save-the-date-go-tour-2027",
+    "detail": "Official in-person GO Tour dates. Consult official event site for ticket and session hours.",
+    "poster": "/api/event-poster?id=tour-alola-kaohsiung-2027",
+    "posterType": "generated"
+  },
+  {
+    "id": "tour-alola-los-angeles-2027",
+    "name": "GO Tour: Alola — Los Angeles",
+    "zone": "America/Los_Angeles",
+    "start": "2027-02-19",
+    "end": "2027-02-21",
+    "category": "event",
+    "confirmation": "confirmed",
+    "source": "https://www.pokemongo.com/news/save-the-date-go-tour-2027",
+    "detail": "Official in-person GO Tour dates. Consult official event site for ticket and session hours.",
+    "poster": "/api/event-poster?id=tour-alola-los-angeles-2027",
+    "posterType": "generated"
   }
 ]
