@@ -1,5 +1,5 @@
-import publicUpdates from '@/lib/public-updates.json';
 "use client";
+import publicUpdates from '@/lib/public-updates.json';
 import dynamic from "next/dynamic";
 import React,{useEffect,useMemo,useState} from 'react';
 import {Button} from '@/components/ui/button';import {Card} from '@/components/ui/card';import {Input} from '@/components/ui/input';
