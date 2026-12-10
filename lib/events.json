@@ -5033,7 +5033,8 @@
     "poster": "/api/event-poster?id=schedule-2026-12-19-raid-day",
     "posterType": "custom",
     "linkedEventId": "event-clone-special-raid-day-dec2026",
-    "confirmation": "confirmed"
+    "confirmation": "confirmed",
+    "supersededBy": "event-clone-special-raid-day-dec2026"
   },
   {
     "id": "schedule-2026-12-26-chingling-hatch-day",

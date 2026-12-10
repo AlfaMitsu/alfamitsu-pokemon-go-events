@@ -56,3 +56,5 @@ test('unconfirmed entries remain labeled and filtering is explicit',()=>{
  assert.equal(filterWeeklyEvents(sample,days,{confirmation:'unconfirmed'}).length,1);
  assert.equal(filterWeeklyEvents(sample,days,{confirmation:'confirmed'}).length,4);
 });
+
+test('special battle days appear in events regardless of legacy category',()=>{for(const name of ['Clone Special Raid Day','Super Mega Raid Day','Gigantamax Max Battle Day'])assert.equal(weeklyEventLane({name,category:'raid'}),'events');assert.equal(weeklyEventLane({name:'Dynamax Eevee — Max Monday',category:'event'}),'max');assert.equal(weeklyEventLane({name:'Mega Gengar — Mega Raids',category:'raid'}),'raids')});
