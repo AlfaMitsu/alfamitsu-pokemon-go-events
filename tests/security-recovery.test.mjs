@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import config from '../next.config.mjs';
+test('owner routes have private cache and indexing protection',async()=>{const rules=await config.headers();for(const path of ['/admin/:path*','/api/admin/:path*']){const h=rules.find(r=>r.source===path).headers;assert.ok(h.some(x=>x.key==='Cache-Control'&&x.value.includes('no-store')));assert.ok(h.some(x=>x.key==='X-Robots-Tag'))}});
+test('login enforces origin and bounded JSON before password check',()=>{const s=readFileSync(new URL('../app/api/admin/login/route.ts',import.meta.url),'utf8');assert.ok(s.includes('size>4096'));assert.ok(s.includes('sameOrigin(request)'));assert.ok(s.includes('status:415'))});

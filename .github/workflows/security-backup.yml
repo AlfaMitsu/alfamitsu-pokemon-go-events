@@ -1,0 +1,42 @@
+name: Security and recovery checks
+on:
+  schedule:
+    - cron: '45 3 * * 0'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - name: Create and verify tracked-source recovery archive
+        run: |
+          set -eu
+          git archive --format=tar.gz --output="$RUNNER_TEMP/recovery.tar.gz" HEAD
+          cd "$RUNNER_TEMP"
+          sha256sum recovery.tar.gz > recovery.sha256
+          sha256sum -c recovery.sha256
+          mkdir restored
+          tar -xzf recovery.tar.gz -C restored
+          cd restored
+          node scripts/check-events.mjs
+          node scripts/check-posters.mjs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: recovery-${{ github.sha }}
+          path: |
+            ${{ runner.temp }}/recovery.tar.gz
+            ${{ runner.temp }}/recovery.sha256
+          retention-days: 30
+      - name: Production dependency audit
+        run: npm audit --omit=dev --audit-level=high
+      - name: Production endpoint health
+        if: always()
+        run: node scripts/website-health.mjs
