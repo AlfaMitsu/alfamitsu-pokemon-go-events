@@ -1,5 +1,9 @@
 [
   {
+    "title": "January event calendar and confirmed schedules",
+    "detail": "Treecko, Froslass, Charcadet, Winter Marathon, January rotations and regional event details have been refreshed. Duplicate date announcements are consolidated."
+  },
+  {
     "title": "December events refreshed",
     "detail": "See the December Community Day, Minior showers, Winter Holiday, Chingling Hatch Day and New Year schedules."
   },
@@ -34,9 +38,5 @@
   {
     "title": "Smart Event Planner",
     "detail": "Organize event priorities, saved events and daily checklists."
-  },
-  {
-    "title": "Battle preparation tools",
-    "detail": "Explore raid and Max Battle planning tools and GO Battle League resources."
   }
 ]

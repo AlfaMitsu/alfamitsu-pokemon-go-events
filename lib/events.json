@@ -4,13 +4,12 @@
     "start": "",
     "end": "",
     "name": "Thailand Event",
-    "detail": "Date TBA",
+    "detail": "Undated Thailand event placeholder; date and hours remain unverified.",
     "zone": "Asia/Bangkok",
-    "endTime": "20:00",
-    "startTime": "00:00",
     "poster": "/posters/custom-ev063.jpg",
     "source": null,
-    "posterType": "custom"
+    "posterType": "custom",
+    "confirmation": "unconfirmed"
   },
   {
     "id": "historic-raid-01-01-5-raids-blacephalon",
@@ -4026,37 +4025,35 @@
     "id": "ev023",
     "start": "2026-11-07",
     "end": "2027-01-31",
-    "name": "30th Anniversary Mall Explorations",
-    "detail": "Jewel Singapore Pokémon 30th Anniversary Mall Exploration, November 7, 2026–January 31, 2027. Event-themed encounter: Pikachu wearing a party hat. Visiting a participating mall unlocks limited Timed Research; designated areas offer four-hour Lure Modules.",
+    "name": "30th Anniversary Mall Explorations — Jewel Singapore",
+    "detail": "Jewel Singapore: visit during announced dates for party-hat Pikachu Timed Research and four-hour Lures in designated areas. Daily opening/gameplay hours are not specified.",
     "zone": "Asia/Singapore",
-    "endTime": "20:00",
-    "startTime": "00:00",
     "poster": "/posters/custom-ev023.jpg",
-    "source": "https://pokemongo.com/news/apac-mall-exploration-2026?hl=en",
+    "source": "https://pokemongo.com/news/apac-mall-exploration-2026",
     "posterType": "custom",
     "infographicSource": "https://pokemongohub.net/post/event/pokemon-go-november-2026-events/",
     "infographicCredit": "Pokémon GO Hub — November 2026 event calendar",
     "featuredPokemon": [
       "Pikachu"
-    ]
+    ],
+    "confirmation": "confirmed"
   },
   {
     "id": "ev024",
     "start": "2026-11-07",
     "end": "2027-02-28",
-    "name": "30th Anniversary Mall Explorations",
-    "detail": "Changi Airport Singapore Pokémon 30th Anniversary Mall Exploration, November 7, 2026–February 28, 2027. Featured encounter: party-hat Pikachu, with limited mall Timed Research and four-hour Lure Module effects in designated areas.",
+    "name": "30th Anniversary Mall Explorations — Changi Airport",
+    "detail": "Changi Airport: visit during announced dates for party-hat Pikachu Timed Research and four-hour Lures in designated areas. Daily opening/gameplay hours are not specified.",
     "zone": "Asia/Singapore",
-    "endTime": "20:00",
-    "startTime": "00:00",
     "poster": "/posters/custom-ev024.jpg",
-    "source": "https://pokemongo.com/news/apac-mall-exploration-2026?hl=en",
+    "source": "https://pokemongo.com/news/apac-mall-exploration-2026",
     "posterType": "custom",
     "infographicSource": "https://pokemongohub.net/post/event/pokemon-go-november-2026-events/",
     "infographicCredit": "Pokémon GO Hub — November 2026 event calendar",
     "featuredPokemon": [
       "Pikachu"
-    ]
+    ],
+    "confirmation": "confirmed"
   },
   {
     "id": "ev022",
@@ -4102,21 +4099,18 @@
     "id": "ev029",
     "start": "2026-11-09",
     "end": "2027-01-03",
-    "name": "Hong Kong Festival Walk",
-    "detail": "Pokémon's 30 Years of Joy at Festival Walk, Hong Kong. The Pokémon GO Mall Exploration gameplay period runs November 9, 2026–January 3, 2027, with party-hat Pikachu, event Timed Research, and four-hour Lure Modules within designated areas.",
+    "name": "30th Anniversary Mall Explorations — Festival Walk, Hong Kong",
+    "detail": "Festival Walk, Hong Kong: visit during announced dates for party-hat Pikachu Timed Research and four-hour Lures in designated areas. Daily opening/gameplay hours are not specified.",
     "zone": "Asia/Hong_Kong",
-    "endTime": "20:00",
-    "startTime": "00:00",
     "poster": "/posters/custom-ev029.jpg",
-    "source": "https://pokemongo.com/news/apac-mall-exploration-2026?hl=en",
+    "source": "https://pokemongo.com/news/apac-mall-exploration-2026",
     "posterType": "custom",
     "infographicSource": "https://pokemongohub.net/post/event/pokemon-go-november-2026-events/",
     "infographicCredit": "Pokémon GO Hub — November 2026 event calendar",
     "featuredPokemon": [
-      "Pikachu",
-      "Bulbasaur",
-      "Charmander"
-    ]
+      "Pikachu"
+    ],
+    "confirmation": "confirmed"
   },
   {
     "id": "ev025",
@@ -4944,14 +4938,16 @@
     "id": "ev049",
     "start": "2026-12-10",
     "end": "2027-01-03",
-    "name": "30th Anniversary Mall Explorations",
-    "detail": "SM North EDSA",
+    "name": "30th Anniversary Mall Explorations — SM North EDSA",
+    "detail": "SM North EDSA: visit during announced dates for party-hat Pikachu Timed Research and four-hour Lures in designated areas. Daily opening/gameplay hours are not specified.",
     "zone": "Asia/Manila",
-    "endTime": "20:00",
-    "startTime": "00:00",
     "poster": "/posters/custom-ev049.jpg",
-    "source": null,
-    "posterType": "custom"
+    "source": "https://pokemongo.com/news/apac-mall-exploration-2026",
+    "posterType": "custom",
+    "featuredPokemon": [
+      "Pikachu"
+    ],
+    "confirmation": "confirmed"
   },
   {
     "id": "ev050",
@@ -4974,10 +4970,16 @@
     "name": "Pokémon GO × ANA: Blue Pokémon Jet — Japan",
     "category": "event",
     "zone": "Asia/Tokyo",
-    "detail": "Japan-specific Pokémon GO × ANA Blue Pokémon Jet collaboration period, December 11, 2026–August 31, 2027. User-supplied dates; flight routes, availability, and in-game details have not been independently verified.",
-    "source": null,
+    "detail": "Airport collaboration in Japan, Dec 11 at 1 PM through Aug 31 at 8 PM. Selected airports feature ANA-themed PokéStops and Gyms; Squirtle with a Blue Pokémon Jet background appears in raids. Timed Research expires three days after receipt.",
+    "source": "https://pokemongo.com/news/2026_ana_blue",
     "poster": "/api/event-poster?id=schedule-2026-12-11-ana-blue-pokemon-jet",
-    "posterType": "custom"
+    "posterType": "custom",
+    "startTime": "13:00",
+    "endTime": "20:00",
+    "featuredPokemon": [
+      "Squirtle"
+    ],
+    "confirmation": "confirmed"
   },
   {
     "id": "schedule-2026-12-12-december-community-day-all-star-weekend",
@@ -5059,66 +5061,78 @@
     "end": "2027-01-02",
     "name": "Treecko Community Day Classic",
     "category": "community-day",
-    "detail": "January 2 Community Day Classic date officially announced. Treecko is datamined, not officially confirmed; featured species may change.",
-    "source": "https://pogo.nerfplz.com/news/",
+    "detail": "Confirmed Treecko Community Day Classic, 2–5 PM local. 3× catch XP; evolve Grovyle by 9 PM local for Frenzy Plant; lure bonus lasts until 9 PM.",
+    "source": "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027",
     "poster": "/api/event-poster?id=schedule-2027-01-02-treecko-community-day-classic",
     "posterType": "custom",
     "featuredPokemon": [
       "Treecko"
     ],
-    "confirmation": "unconfirmed"
+    "confirmation": "confirmed",
+    "startTime": "14:00",
+    "endTime": "17:00"
   },
   {
     "id": "schedule-2027-01-09-super-mega-raid-day",
     "start": "2027-01-09",
     "end": "2027-01-09",
-    "name": "Super Mega Raid Day",
+    "name": "Froslass Super Mega Raid Day",
     "category": "raid",
-    "detail": "Schedule supplied by AlfaMitsu Services. Exact local start/end times, bonuses, and any unannounced featured Pokémon are not yet specified; check official event details before planning.",
-    "source": null,
+    "detail": "Mega Froslass debuts in Super Mega Raids. Increased shiny Froslass chance, up to six free Raid Passes, Mega Level 1 unlocked for caught Froslass; optional paid ticket and free Timed Research.",
+    "source": "https://pokemongo.com/news/froslass-super-mega-raid-day-2027",
     "poster": "/api/event-poster?id=schedule-2027-01-09-super-mega-raid-day",
-    "posterType": "custom"
+    "posterType": "custom",
+    "startTime": "14:00",
+    "endTime": "17:00",
+    "featuredPokemon": [
+      "Mega Froslass",
+      "Froslass"
+    ],
+    "confirmation": "confirmed"
   },
   {
     "id": "ev052",
     "start": "2027-01-09",
     "end": "2027-01-10",
     "name": "Thailand Event",
-    "detail": "",
+    "detail": "User-supplied Thailand event placeholder; no separate Jan 9–10 announcement verified. Distinct from the confirmed centralwOrld mall event unless verified otherwise.",
     "zone": "Asia/Bangkok",
-    "endTime": "20:00",
-    "startTime": "00:00",
     "poster": "/posters/custom-ev052.jpg",
     "source": null,
-    "posterType": "custom"
+    "posterType": "custom",
+    "confirmation": "unconfirmed"
   },
   {
     "id": "ev053",
     "start": "2027-01-15",
     "end": "2027-01-31",
-    "name": "30th Anniversary Mall Explorations",
-    "detail": "SM Marikina",
+    "name": "30th Anniversary Mall Explorations — SM Marikina",
+    "detail": "SM Marikina: visit during announced dates for party-hat Pikachu Timed Research and four-hour Lures in designated areas. Daily opening/gameplay hours are not specified.",
     "zone": "Asia/Manila",
-    "endTime": "20:00",
-    "startTime": "00:00",
     "poster": "/posters/custom-ev053.jpg",
-    "source": null,
-    "posterType": "custom"
+    "source": "https://pokemongo.com/news/apac-mall-exploration-2026",
+    "posterType": "custom",
+    "featuredPokemon": [
+      "Pikachu"
+    ],
+    "confirmation": "confirmed"
   },
   {
     "id": "schedule-2027-01-16-charcadet-community-day",
     "start": "2027-01-16",
     "end": "2027-01-16",
     "name": "Charcadet Community Day",
-    "category": "event",
+    "category": "community-day",
     "featuredPokemon": [
       "Charcadet"
     ],
-    "detail": "January 16 Community Day date officially announced. Charcadet is user-reported and unverified; featured species may change.",
-    "source": null,
+    "detail": "Confirmed Charcadet Community Day, 2–5 PM local; 3× catch Stardust, 2× catch Candy, increased shiny chance. Evolve by 9 PM local for Armor Cannon (Armarouge) or Bitter Blade (Ceruledge).",
+    "source": "https://pokemongo.com/news/communityday-january-2027-charcadet",
     "poster": "/api/event-poster?id=schedule-2027-01-16-charcadet-community-day",
     "posterType": "custom",
-    "confirmation": "unconfirmed"
+    "confirmation": "confirmed",
+    "startTime": "14:00",
+    "endTime": "17:00"
   },
   {
     "id": "schedule-2027-01-16-community-day",
@@ -5126,11 +5140,12 @@
     "end": "2027-01-16",
     "name": "Community Day",
     "category": "community-day",
-    "detail": "Official Community Day date; featured Pokémon not yet officially announced. See the separate unconfirmed species report only as speculation.",
+    "detail": "Original date announcement, superseded by officially confirmed Charcadet Community Day.",
     "source": "https://pokemongo.com/seasons/daydream-destinations",
     "poster": "/api/event-poster?id=schedule-2027-01-16-community-day",
     "posterType": "custom",
-    "confirmation": "confirmed"
+    "confirmation": "confirmed",
+    "supersededBy": "schedule-2027-01-16-charcadet-community-day"
   },
   {
     "id": "schedule-2027-01-23-max-battle-day",
@@ -5138,23 +5153,28 @@
     "end": "2027-01-23",
     "name": "Max Battle Day",
     "category": "max-battle",
-    "detail": "Schedule supplied by AlfaMitsu Services. Exact local start/end times, bonuses, and any unannounced featured Pokémon are not yet specified; check official event details before planning.",
-    "source": null,
+    "detail": "The date is officially announced. Featured Pokémon, bonuses and exact hours await an event-specific announcement.",
+    "source": "https://www.pokemongo.com/news/save-the-date-s25",
     "poster": "/api/event-poster?id=schedule-2027-01-23-max-battle-day",
-    "posterType": "custom"
+    "posterType": "custom",
+    "confirmation": "confirmed"
   },
   {
     "id": "ev054",
     "start": "2027-01-23",
     "end": "2027-01-24",
     "name": "PokéXciting! Manila",
-    "detail": "Pokémon 30th-anniversary celebration in Manila; venue and gameplay details subject to announcement.",
-    "zone": "",
-    "endTime": "20:00",
-    "startTime": "00:00",
+    "detail": "PokéXciting! Manila — SM Mall of Asia surroundings. Local gameplay 10 AM–10 PM daily; regional costume Pikachu appears in the city for one month after the local event.",
+    "zone": "Asia/Manila",
+    "endTime": "22:00",
+    "startTime": "10:00",
     "poster": "/posters/custom-ev054.jpg",
-    "source": "https://pokemongo.com/news/save-the-date-apac-30th-anniversary-2026",
-    "posterType": "custom"
+    "source": "https://pokemongo.com/news/event-apac-30th-anniversary-2026",
+    "posterType": "custom",
+    "featuredPokemon": [
+      "Pikachu"
+    ],
+    "confirmation": "confirmed"
   },
   {
     "id": "schedule-2027-01-30-super-mega-raid-day",
@@ -5162,23 +5182,26 @@
     "end": "2027-01-30",
     "name": "Super Mega Raid Day",
     "category": "raid",
-    "detail": "Schedule supplied by AlfaMitsu Services. Exact local start/end times, bonuses, and any unannounced featured Pokémon are not yet specified; check official event details before planning.",
-    "source": null,
+    "detail": "The date is officially announced. Featured Pokémon, bonuses and exact hours await an event-specific announcement.",
+    "source": "https://www.pokemongo.com/news/save-the-date-s25",
     "poster": "/api/event-poster?id=schedule-2027-01-30-super-mega-raid-day",
-    "posterType": "custom"
+    "posterType": "custom",
+    "confirmation": "confirmed"
   },
   {
     "id": "ev055",
     "start": "2027-02-05",
     "end": "2027-02-14",
-    "name": "30th Anniversary Mall Explorations",
-    "detail": "SM Seaside Cebu",
+    "name": "30th Anniversary Mall Explorations — SM Seaside Cebu",
+    "detail": "SM Seaside Cebu: visit during announced dates for party-hat Pikachu Timed Research and four-hour Lures in designated areas. Daily opening/gameplay hours are not specified.",
     "zone": "Asia/Manila",
-    "endTime": "20:00",
-    "startTime": "00:00",
     "poster": "/posters/custom-ev055.jpg",
-    "source": null,
-    "posterType": "custom"
+    "source": "https://pokemongo.com/news/apac-mall-exploration-2026",
+    "posterType": "custom",
+    "featuredPokemon": [
+      "Pikachu"
+    ],
+    "confirmation": "confirmed"
   },
   {
     "id": "schedule-2027-02-06-community-day",
@@ -5186,23 +5209,28 @@
     "end": "2027-02-06",
     "name": "Community Day",
     "category": "community-day",
-    "detail": "Schedule supplied by AlfaMitsu Services. Exact local start/end times, bonuses, and any unannounced featured Pokémon are not yet specified; check official event details before planning.",
-    "source": null,
+    "detail": "The date is officially announced. Featured Pokémon, bonuses and exact hours await an event-specific announcement.",
+    "source": "https://www.pokemongo.com/news/save-the-date-s25",
     "poster": "/api/event-poster?id=schedule-2027-02-06-community-day",
-    "posterType": "custom"
+    "posterType": "custom",
+    "confirmation": "confirmed"
   },
   {
     "id": "ev056",
     "start": "2027-02-13",
     "end": "2027-02-14",
     "name": "PokéXciting! Bangkok",
-    "detail": "Pokémon 30th-anniversary celebrations in Bangkok; more information to be announced.",
+    "detail": "PokéXciting! Bangkok — gameplay area to be announced. Local gameplay 10 AM–10 PM daily; regional costume Pikachu appears in the city for one month after the local event.",
     "zone": "Asia/Bangkok",
-    "endTime": "20:00",
-    "startTime": "00:00",
+    "endTime": "22:00",
+    "startTime": "10:00",
     "poster": "/posters/custom-ev056.jpg",
-    "source": "https://pokemongo.com/news/save-the-date-apac-30th-anniversary-2026",
-    "posterType": "custom"
+    "source": "https://pokemongo.com/news/event-apac-30th-anniversary-2026",
+    "posterType": "custom",
+    "featuredPokemon": [
+      "Pikachu"
+    ],
+    "confirmation": "confirmed"
   },
   {
     "id": "schedule-2027-02-13-raid-day",
@@ -5210,23 +5238,26 @@
     "end": "2027-02-13",
     "name": "Raid Day",
     "category": "raid",
-    "detail": "Schedule supplied by AlfaMitsu Services. Exact local start/end times, bonuses, and any unannounced featured Pokémon are not yet specified; check official event details before planning.",
-    "source": null,
+    "detail": "The date is officially announced. Featured Pokémon, bonuses and exact hours await an event-specific announcement.",
+    "source": "https://www.pokemongo.com/news/save-the-date-s25",
     "poster": "/api/event-poster?id=schedule-2027-02-13-raid-day",
-    "posterType": "custom"
+    "posterType": "custom",
+    "confirmation": "confirmed"
   },
   {
     "id": "ev057",
     "start": "2027-02-20",
     "end": "2027-03-07",
-    "name": "30th Anniversary Mall Explorations",
-    "detail": "SM Davao",
+    "name": "30th Anniversary Mall Explorations — SM Davao",
+    "detail": "SM Davao: visit during announced dates for party-hat Pikachu Timed Research and four-hour Lures in designated areas. Daily opening/gameplay hours are not specified.",
     "zone": "Asia/Manila",
-    "endTime": "20:00",
-    "startTime": "00:00",
     "poster": "/posters/custom-ev057.jpg",
-    "source": null,
-    "posterType": "custom"
+    "source": "https://pokemongo.com/news/apac-mall-exploration-2026",
+    "posterType": "custom",
+    "featuredPokemon": [
+      "Pikachu"
+    ],
+    "confirmation": "confirmed"
   },
   {
     "id": "schedule-2027-02-27-go-tour-alola-masterwork-poipole",
@@ -5234,15 +5265,16 @@
     "end": "2027-02-28",
     "name": "GO Tour: Alola — Shiny Poipole Masterwork Research",
     "category": "event",
-    "detail": "User-reported Shiny Poipole reward in GO Tour 2027 Masterwork Research. Availability, ticket requirements, research release and completion deadlines are unverified; the displayed dates reflect the related Global event window, not a confirmed research deadline.",
-    "source": null,
+    "detail": "Confirmed ticket-exclusive Shiny Poipole Masterwork Research does not expire. Consolidated into the global event; the event dates are not a research deadline.",
+    "source": "https://www.pokemongo.com/en/gotour/global",
     "linkedEventId": "schedule-2027-02-27-go-tour-alola-global",
     "featuredPokemon": [
       "Shiny Poipole"
     ],
     "poster": "/api/event-poster?id=schedule-2027-02-27-go-tour-alola-masterwork-poipole",
     "posterType": "custom",
-    "confirmation": "unconfirmed"
+    "confirmation": "confirmed",
+    "supersededBy": "schedule-2027-02-27-go-tour-alola-global"
   },
   {
     "id": "schedule-2027-02-27-go-tour-alola-global",
@@ -5251,12 +5283,15 @@
     "name": "Pokémon GO Tour: Alola — Global",
     "category": "event",
     "endTime": "18:00",
-    "detail": "February 27–28, 10 AM–6 PM local daily. Free participation; optional ticket includes increased shiny chance, double Incense duration and up to nine free raid passes per day. All trainers: six special trades daily and half trade Stardust.",
+    "detail": "Feb 27–28, 10 AM–6 PM local each day. Free participation; optional ticket includes Shiny Poipole Masterwork Research (no expiration), increased shiny chance and other bonuses. Type: Null and Silvally debut; Type: Null in five-star raids.",
     "source": "https://www.pokemongo.com/en/gotour/global",
     "poster": "/api/event-poster?id=schedule-2027-02-27-go-tour-alola-global",
     "posterType": "custom",
     "featuredPokemon": [
-      "Poipole"
+      "Type: Null",
+      "Silvally",
+      "Poipole",
+      "Pikachu"
     ],
     "confirmation": "confirmed",
     "startTime": "10:00"
@@ -5265,66 +5300,79 @@
     "id": "ev058",
     "start": "2027-03-13",
     "end": "2027-03-28",
-    "name": "30th Anniversary Mall Explorations",
-    "detail": "SM CDO Downtown",
+    "name": "30th Anniversary Mall Explorations — SM CDO Downtown",
+    "detail": "SM CDO Downtown: visit during announced dates for party-hat Pikachu Timed Research and four-hour Lures in designated areas. Daily opening/gameplay hours are not specified.",
     "zone": "Asia/Manila",
-    "endTime": "20:00",
-    "startTime": "00:00",
     "poster": "/posters/custom-ev058.jpg",
-    "source": null,
-    "posterType": "custom"
+    "source": "https://pokemongo.com/news/apac-mall-exploration-2026",
+    "posterType": "custom",
+    "featuredPokemon": [
+      "Pikachu"
+    ],
+    "confirmation": "confirmed"
   },
   {
     "id": "ev059",
     "start": "2027-05-03",
     "end": "2027-05-08",
     "name": "Minior: Eta Aquariids",
-    "detail": "",
+    "detail": "Minior meteor shower runs from 5 PM on the first day until 11:59 PM on the last day local time. Increased Minior encounters 5–9 PM daily; overlapping events may affect appearance.",
     "zone": "",
-    "endTime": "20:00",
-    "startTime": "00:00",
+    "endTime": "23:59",
+    "startTime": "17:00",
     "poster": "/posters/custom-ev059.jpg",
-    "source": null,
-    "posterType": "custom"
+    "source": "https://pokemongo.com/news/minior-meteor-showers-2026",
+    "posterType": "custom",
+    "featuredPokemon": [
+      "Minior"
+    ],
+    "confirmation": "confirmed"
   },
   {
     "id": "ev060",
     "start": "2027-05-28",
     "end": "2027-05-28",
     "name": "Denver Fossil Museum",
-    "detail": "",
+    "detail": "Reported Denver fossil museum event date; official Pokémon GO announcement and gameplay hours not verified.",
     "zone": "America/Denver",
-    "endTime": "20:00",
-    "startTime": "00:00",
     "poster": "/posters/custom-ev060.jpg",
     "source": null,
-    "posterType": "custom"
+    "posterType": "custom",
+    "confirmation": "unconfirmed"
   },
   {
     "id": "ev061",
     "start": "2027-07-28",
     "end": "2027-08-02",
     "name": "Minior: Southern Delta Aquariids",
-    "detail": "",
+    "detail": "Minior meteor shower runs from 5 PM on the first day until 11:59 PM on the last day local time. Increased Minior encounters 5–9 PM daily; overlapping events may affect appearance.",
     "zone": "",
-    "endTime": "20:00",
-    "startTime": "00:00",
+    "endTime": "23:59",
+    "startTime": "17:00",
     "poster": "/posters/custom-ev061.jpg",
-    "source": null,
-    "posterType": "custom"
+    "source": "https://pokemongo.com/news/minior-meteor-showers-2026",
+    "posterType": "custom",
+    "featuredPokemon": [
+      "Minior"
+    ],
+    "confirmation": "confirmed"
   },
   {
     "id": "ev062",
     "start": "2027-08-10",
     "end": "2027-08-15",
     "name": "Minior: Perseids",
-    "detail": "",
+    "detail": "Minior meteor shower runs from 5 PM on the first day until 11:59 PM on the last day local time. Increased Minior encounters 5–9 PM daily; overlapping events may affect appearance.",
     "zone": "",
-    "endTime": "20:00",
-    "startTime": "00:00",
+    "endTime": "23:59",
+    "startTime": "17:00",
     "poster": "/posters/custom-ev062.jpg",
-    "source": null,
-    "posterType": "custom"
+    "source": "https://pokemongo.com/news/minior-meteor-showers-2026",
+    "posterType": "custom",
+    "featuredPokemon": [
+      "Minior"
+    ],
+    "confirmation": "confirmed"
   },
   {
     "id": "gbl-master-mega-catch-cup-nov-2026",
@@ -6137,7 +6185,8 @@
     "poster": "/api/event-poster?id=choose-your-path-2026-12-15",
     "posterType": "generated",
     "startTime": "10:00",
-    "endTime": "20:00"
+    "endTime": "20:00",
+    "confirmation": "confirmed"
   },
   {
     "id": "choose-your-path-2027-01-12",
@@ -6150,7 +6199,8 @@
     "poster": "/api/event-poster?id=choose-your-path-2027-01-12",
     "posterType": "generated",
     "startTime": "10:00",
-    "endTime": "20:00"
+    "endTime": "20:00",
+    "confirmation": "confirmed"
   },
   {
     "id": "choose-your-path-2027-01-26",
@@ -6163,7 +6213,8 @@
     "poster": "/api/event-poster?id=choose-your-path-2027-01-26",
     "posterType": "generated",
     "startTime": "10:00",
-    "endTime": "20:00"
+    "endTime": "20:00",
+    "confirmation": "confirmed"
   },
   {
     "id": "choose-your-path-2027-02-16",
@@ -6176,7 +6227,8 @@
     "poster": "/api/event-poster?id=choose-your-path-2027-02-16",
     "posterType": "generated",
     "startTime": "10:00",
-    "endTime": "20:00"
+    "endTime": "20:00",
+    "confirmation": "confirmed"
   },
   {
     "id": "stuttgart-regionals-2026",
@@ -6699,10 +6751,12 @@
     "end": "2027-02-21",
     "category": "event",
     "confirmation": "confirmed",
-    "source": "https://www.pokemongo.com/news/save-the-date-go-tour-2027",
-    "detail": "Official in-person GO Tour dates. Consult official event site for ticket and session hours.",
+    "source": "https://www.pokemongo.com/en/gotour/kaohsiung",
+    "detail": "Ticketed gameplay at Love River Bay and Pier-2 Art Center, 9 AM–5 PM daily; only on the date and in the area specified by your ticket.",
     "poster": "/api/event-poster?id=tour-alola-kaohsiung-2027",
-    "posterType": "generated"
+    "posterType": "generated",
+    "startTime": "09:00",
+    "endTime": "17:00"
   },
   {
     "id": "tour-alola-los-angeles-2027",
@@ -6712,9 +6766,821 @@
     "end": "2027-02-21",
     "category": "event",
     "confirmation": "confirmed",
-    "source": "https://www.pokemongo.com/news/save-the-date-go-tour-2027",
-    "detail": "Official in-person GO Tour dates. Consult official event site for ticket and session hours.",
+    "source": "https://www.pokemongo.com/en/gotour/losangeles",
+    "detail": "Ticketed gameplay at Rose Bowl Stadium and Brookside Golf Course, 9 AM–5 PM daily; only on the date and in the area specified by your ticket.",
     "poster": "/api/event-poster?id=tour-alola-los-angeles-2027",
-    "posterType": "generated"
+    "posterType": "generated",
+    "startTime": "09:00",
+    "endTime": "17:00"
+  },
+  {
+    "id": "mall-exploration-sm-moa-2026",
+    "name": "30th Anniversary Mall Explorations — SM Mall of Asia",
+    "start": "2026-10-01",
+    "end": "2027-01-31",
+    "category": "event",
+    "detail": "Visit for party-hat Pikachu Timed Research and four-hour Lures in designated areas. Exact daily hours not stated.",
+    "source": "https://pokemongo.com/news/apac-mall-exploration-2026",
+    "poster": "/api/event-poster?id=mall-exploration-sm-moa-2026",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "zone": "Asia/Manila",
+    "featuredPokemon": [
+      "Pikachu"
+    ]
+  },
+  {
+    "id": "mall-exploration-ombak-klcc-2026",
+    "name": "30th Anniversary Mall Explorations — Ombak KLCC",
+    "start": "2026-10-01",
+    "end": "2026-12-31",
+    "category": "event",
+    "detail": "Visit for party-hat Pikachu Timed Research and four-hour Lures in designated areas. Exact daily hours not stated.",
+    "source": "https://pokemongo.com/news/apac-mall-exploration-2026",
+    "poster": "/api/event-poster?id=mall-exploration-ombak-klcc-2026",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "zone": "Asia/Kuala_Lumpur",
+    "featuredPokemon": [
+      "Pikachu"
+    ]
+  },
+  {
+    "id": "mall-exploration-centralworld-2027",
+    "name": "30th Anniversary Mall Explorations — centralwOrld Bangkok",
+    "start": "2027-01-09",
+    "end": "2027-02-28",
+    "category": "event",
+    "detail": "Visit for party-hat Pikachu Timed Research and four-hour Lures in designated areas. Exact daily hours not stated.",
+    "source": "https://pokemongo.com/news/apac-mall-exploration-2026",
+    "poster": "/api/event-poster?id=mall-exploration-centralworld-2027",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "zone": "Asia/Bangkok",
+    "featuredPokemon": [
+      "Pikachu"
+    ]
+  },
+  {
+    "id": "tour-alola-kaohsiung-2027-ultra-night",
+    "name": "GO Tour: Alola — Kaohsiung Ultra Night",
+    "start": "2027-02-19",
+    "end": "2027-02-21",
+    "category": "event",
+    "detail": "Separately ticketed evening experience at Love River Bay and Pier-2 Art Center. Gameplay limited to selected ticket date and hours. Ultra Beasts appear in rotating raids.",
+    "source": "https://www.pokemongo.com/en/gotour/kaohsiung/ultra-night",
+    "poster": "/api/event-poster?id=tour-alola-kaohsiung-2027-ultra-night",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "zone": "Asia/Taipei",
+    "startTime": "17:00",
+    "endTime": "19:00",
+    "linkedEventId": "tour-alola-kaohsiung-2027",
+    "featuredPokemon": [
+      "Nihilego",
+      "Buzzwole",
+      "Pheromosa",
+      "Xurkitree",
+      "Celesteela",
+      "Kartana",
+      "Guzzlord",
+      "Stakataka",
+      "Blacephalon"
+    ]
+  },
+  {
+    "id": "tour-alola-los-angeles-2027-ultra-night",
+    "name": "GO Tour: Alola — Los Angeles Ultra Night",
+    "start": "2027-02-19",
+    "end": "2027-02-21",
+    "category": "event",
+    "detail": "Separately ticketed evening experience at Rose Bowl Stadium and Brookside Golf Course. Gameplay limited to selected ticket date and hours. Ultra Beasts appear in rotating raids.",
+    "source": "https://www.pokemongo.com/en/gotour/losangeles/ultra-night",
+    "poster": "/api/event-poster?id=tour-alola-los-angeles-2027-ultra-night",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "zone": "America/Los_Angeles",
+    "startTime": "18:00",
+    "endTime": "20:00",
+    "linkedEventId": "tour-alola-los-angeles-2027",
+    "featuredPokemon": [
+      "Nihilego",
+      "Buzzwole",
+      "Pheromosa",
+      "Xurkitree",
+      "Celesteela",
+      "Kartana",
+      "Guzzlord",
+      "Stakataka",
+      "Blacephalon"
+    ]
+  },
+  {
+    "id": "gwangju-fossil-museum-2026",
+    "name": "Pokémon Fossil Museum — Gwangju",
+    "start": "2026-12-18",
+    "end": "2027-08-31",
+    "category": "event",
+    "detail": "National Gwangju Science Museum, South Korea. Gameplay daily 9 AM–6 PM; Excavator Pikachu in 1-star raids and Mega Aerodactyl in Mega Raids. Remote Raid Passes cannot be used; one 1-star raid per Gym per day. Museum exhibition starts Dec 19.",
+    "source": "https://pokemongo.com/ko/news/ko-fossil-museum",
+    "poster": "/api/event-poster?id=gwangju-fossil-museum-2026",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "zone": "Asia/Seoul",
+    "startTime": "09:00",
+    "endTime": "18:00",
+    "featuredPokemon": [
+      "Pikachu",
+      "Mega Aerodactyl"
+    ]
+  },
+  {
+    "id": "winter-marathon-warming-up-2027",
+    "name": "Winter Marathon: Warming Up",
+    "start": "2027-01-05",
+    "end": "2027-01-11",
+    "category": "event",
+    "detail": "Shiny Clobbopus debuts during the event.",
+    "source": "https://pokemongo.com/news/winter-marathon-warming-up-2027",
+    "poster": "/api/event-poster?id=winter-marathon-warming-up-2027",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "startTime": "10:00",
+    "endTime": "20:00",
+    "featuredPokemon": [
+      "Clobbopus"
+    ]
+  },
+  {
+    "id": "gone-fishing-2027",
+    "name": "Gone Fishing",
+    "start": "2027-01-19",
+    "end": "2027-01-25",
+    "category": "event",
+    "detail": "Official January update names Gone Fishing; Jan 19–25 reported by Leek Duck. Exact times are provisional and details await an official event article.",
+    "source": "https://leekduck.com/events/gone-fishing-2027/",
+    "poster": "/api/event-poster?id=gone-fishing-2027",
+    "posterType": "custom",
+    "confirmation": "unconfirmed"
+  },
+  {
+    "id": "go-pass-december-2026",
+    "name": "GO Pass: December",
+    "start": "2026-12-01",
+    "end": "2027-01-05",
+    "category": "event",
+    "detail": "December GO Pass features Kyurem; rank up until Jan 5, 10 AM local. Claim rewards by Jan 7, 10 AM local.",
+    "source": "https://pokemongo.com/news/go-pass-december-2026",
+    "poster": "/api/event-poster?id=go-pass-december-2026",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "startTime": "10:00",
+    "endTime": "10:00",
+    "featuredPokemon": [
+      "Kyurem"
+    ]
+  },
+  {
+    "id": "duolingo-timed-research-2026",
+    "name": "Pokémon GO × Duolingo Timed Research",
+    "start": "2026-11-17",
+    "end": "2026-12-31",
+    "category": "event",
+    "detail": "Join quest by Dec 21 at 11:59 PM local, complete lessons on seven different days by Dec 29, claim research rewards by Dec 31 at 11:59 PM local. Quest starts Nov 17 at 10 AM JST; redemption deadlines are local.",
+    "source": "https://pokemongo.com/news/duolingo-2026",
+    "poster": "/api/event-poster?id=duolingo-timed-research-2026",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "featuredPokemon": [
+      "Pikachu",
+      "Meowth",
+      "Chatot",
+      "Lucario"
+    ]
+  },
+  {
+    "id": "adidas-pokemon-research-2026",
+    "name": "adidas × Pokémon GO Timed Research",
+    "start": "2026-09-25",
+    "end": "2027-01-15",
+    "category": "event",
+    "detail": "Visit participating stores worldwide to obtain research by Jan 15 at 8 PM local; complete and claim by Feb 13 at 8 PM local. Rewards include avatar items and Lucario.",
+    "source": "https://pokemongo.com/en/news/pokemon-x-adidas-2026",
+    "poster": "/api/event-poster?id=adidas-pokemon-research-2026",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "featuredPokemon": [
+      "Lucario"
+    ]
+  },
+  {
+    "id": "holiday-gift-research-2026",
+    "name": "Holiday Gift Timed Research",
+    "start": "2026-12-25",
+    "end": "2026-12-28",
+    "category": "event",
+    "detail": "In-game announcement reported by Leek Duck: log in on Dec 25 to receive research; claim by Dec 28 at 8 PM local.",
+    "source": "https://leekduck.com/events/holiday-gift-timed-research/",
+    "poster": "/api/event-poster?id=holiday-gift-research-2026",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "startTime": "00:00",
+    "endTime": "20:00",
+    "linkedEventId": "winter-holiday-2026"
+  },
+  {
+    "id": "earn-xp-every-day-2026",
+    "name": "Earn XP Every Day",
+    "start": "2026-12-15",
+    "end": "2027-01-03",
+    "category": "event",
+    "detail": "Daily Timed Research reported by Leek Duck, up to 27,000 XP per day. Claim each day's rewards before 10 AM local the next day.",
+    "source": "https://leekduck.com/events/earn-xp-every-day/",
+    "poster": "/api/event-poster?id=earn-xp-every-day-2026",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "startTime": "10:00",
+    "endTime": "10:00"
+  },
+  {
+    "id": "max-week-2027-01-04",
+    "name": "Dynamax Roggenrola — Weekly Max Battles",
+    "start": "2027-01-04",
+    "end": "2027-01-10",
+    "category": "max-battle-rotation",
+    "detail": "Weekly featured Max Battle boss; other Pokémon may appear.",
+    "source": "https://leekduck.com/events/max-mondays-2027-01-04/",
+    "poster": "/api/event-poster?id=max-week-2027-01-04",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "featuredPokemon": [
+      "Dynamax Roggenrola"
+    ]
+  },
+  {
+    "id": "max-monday-2027-01-04",
+    "name": "Dynamax Roggenrola — Max Monday",
+    "start": "2027-01-04",
+    "end": "2027-01-04",
+    "category": "event",
+    "detail": "Featured Monday boss and increased Power Spot availability.",
+    "source": "https://leekduck.com/events/max-mondays-2027-01-04/",
+    "poster": "/api/event-poster?id=max-monday-2027-01-04",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "startTime": "06:00",
+    "endTime": "21:00",
+    "featuredPokemon": [
+      "Dynamax Roggenrola"
+    ]
+  },
+  {
+    "id": "max-week-2027-01-11",
+    "name": "Dynamax Slowpoke — Weekly Max Battles",
+    "start": "2027-01-11",
+    "end": "2027-01-17",
+    "category": "max-battle-rotation",
+    "detail": "Weekly featured Max Battle boss; other Pokémon may appear.",
+    "source": "https://leekduck.com/events/max-mondays-2027-01-11/",
+    "poster": "/api/event-poster?id=max-week-2027-01-11",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "featuredPokemon": [
+      "Dynamax Slowpoke"
+    ]
+  },
+  {
+    "id": "max-monday-2027-01-11",
+    "name": "Dynamax Slowpoke — Max Monday",
+    "start": "2027-01-11",
+    "end": "2027-01-11",
+    "category": "event",
+    "detail": "Featured Monday boss and increased Power Spot availability.",
+    "source": "https://leekduck.com/events/max-mondays-2027-01-11/",
+    "poster": "/api/event-poster?id=max-monday-2027-01-11",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "startTime": "06:00",
+    "endTime": "21:00",
+    "featuredPokemon": [
+      "Dynamax Slowpoke"
+    ]
+  },
+  {
+    "id": "max-week-2027-01-18",
+    "name": "Dynamax Mareanie — Weekly Max Battles",
+    "start": "2027-01-18",
+    "end": "2027-01-24",
+    "category": "max-battle-rotation",
+    "detail": "Weekly featured Max Battle boss; other Pokémon may appear.",
+    "source": "https://leekduck.com/events/max-mondays-2027-01-18/",
+    "poster": "/api/event-poster?id=max-week-2027-01-18",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "featuredPokemon": [
+      "Dynamax Mareanie"
+    ]
+  },
+  {
+    "id": "max-monday-2027-01-18",
+    "name": "Dynamax Mareanie — Max Monday",
+    "start": "2027-01-18",
+    "end": "2027-01-18",
+    "category": "event",
+    "detail": "Featured Monday boss and increased Power Spot availability.",
+    "source": "https://leekduck.com/events/max-mondays-2027-01-18/",
+    "poster": "/api/event-poster?id=max-monday-2027-01-18",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "startTime": "06:00",
+    "endTime": "21:00",
+    "featuredPokemon": [
+      "Dynamax Mareanie"
+    ]
+  },
+  {
+    "id": "max-week-2027-01-25",
+    "name": "Dynamax Trapinch — Weekly Max Battles",
+    "start": "2027-01-25",
+    "end": "2027-01-31",
+    "category": "max-battle-rotation",
+    "detail": "Weekly featured Max Battle boss; other Pokémon may appear.",
+    "source": "https://leekduck.com/events/max-mondays-2027-01-25/",
+    "poster": "/api/event-poster?id=max-week-2027-01-25",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "featuredPokemon": [
+      "Dynamax Trapinch"
+    ]
+  },
+  {
+    "id": "max-monday-2027-01-25",
+    "name": "Dynamax Trapinch — Max Monday",
+    "start": "2027-01-25",
+    "end": "2027-01-25",
+    "category": "event",
+    "detail": "Featured Monday boss and increased Power Spot availability.",
+    "source": "https://leekduck.com/events/max-mondays-2027-01-25/",
+    "poster": "/api/event-poster?id=max-monday-2027-01-25",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "startTime": "06:00",
+    "endTime": "21:00",
+    "featuredPokemon": [
+      "Dynamax Trapinch"
+    ]
+  },
+  {
+    "id": "raid-mega-2027-01-06",
+    "name": "Mega Latios — Mega Raids",
+    "start": "2027-01-06",
+    "end": "2027-01-12",
+    "category": "raid",
+    "detail": "Monthly raid rotation reported by Leek Duck.",
+    "source": "https://leekduck.com/events/",
+    "poster": "/api/event-poster?id=raid-mega-2027-01-06",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "startTime": "06:00",
+    "endTime": "22:00",
+    "featuredPokemon": [
+      "Mega Latios"
+    ]
+  },
+  {
+    "id": "raid-hour-2027-01-06",
+    "name": "Mega Latios — Raid Hour",
+    "start": "2027-01-06",
+    "end": "2027-01-06",
+    "category": "raid",
+    "detail": "Raid Hour listed by Leek Duck.",
+    "source": "https://leekduck.com/events/",
+    "poster": "/api/event-poster?id=raid-hour-2027-01-06",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "startTime": "18:00",
+    "endTime": "19:00",
+    "featuredPokemon": [
+      "Mega Latios"
+    ]
+  },
+  {
+    "id": "raid-mega-2027-01-13",
+    "name": "Mega Latias — Mega Raids",
+    "start": "2027-01-13",
+    "end": "2027-01-19",
+    "category": "raid",
+    "detail": "Monthly raid rotation reported by Leek Duck.",
+    "source": "https://leekduck.com/events/",
+    "poster": "/api/event-poster?id=raid-mega-2027-01-13",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "startTime": "06:00",
+    "endTime": "22:00",
+    "featuredPokemon": [
+      "Mega Latias"
+    ]
+  },
+  {
+    "id": "raid-hour-2027-01-13",
+    "name": "Mega Latias — Raid Hour",
+    "start": "2027-01-13",
+    "end": "2027-01-13",
+    "category": "raid",
+    "detail": "Raid Hour listed by Leek Duck.",
+    "source": "https://leekduck.com/events/",
+    "poster": "/api/event-poster?id=raid-hour-2027-01-13",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "startTime": "18:00",
+    "endTime": "19:00",
+    "featuredPokemon": [
+      "Mega Latias"
+    ]
+  },
+  {
+    "id": "raid-mega-2027-01-20",
+    "name": "Mega Mawile — Mega Raids",
+    "start": "2027-01-20",
+    "end": "2027-01-26",
+    "category": "raid",
+    "detail": "Monthly raid rotation reported by Leek Duck.",
+    "source": "https://leekduck.com/events/",
+    "poster": "/api/event-poster?id=raid-mega-2027-01-20",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "startTime": "06:00",
+    "endTime": "22:00",
+    "featuredPokemon": [
+      "Mega Mawile"
+    ]
+  },
+  {
+    "id": "raid-five-2027-01-20",
+    "name": "Raikou, Entei, Suicune — Five-Star Raids",
+    "start": "2027-01-20",
+    "end": "2027-01-26",
+    "category": "raid",
+    "detail": "Monthly five-star raid rotation reported by Leek Duck.",
+    "source": "https://leekduck.com/events/",
+    "poster": "/api/event-poster?id=raid-five-2027-01-20",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "startTime": "06:00",
+    "endTime": "22:00",
+    "featuredPokemon": [
+      "Raikou",
+      "Entei",
+      "Suicune"
+    ]
+  },
+  {
+    "id": "raid-hour-2027-01-20",
+    "name": "Raikou, Entei, Suicune — Raid Hour",
+    "start": "2027-01-20",
+    "end": "2027-01-20",
+    "category": "raid",
+    "detail": "Raid Hour listed by Leek Duck.",
+    "source": "https://leekduck.com/events/",
+    "poster": "/api/event-poster?id=raid-hour-2027-01-20",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "startTime": "18:00",
+    "endTime": "19:00",
+    "featuredPokemon": [
+      "Raikou",
+      "Entei",
+      "Suicune"
+    ]
+  },
+  {
+    "id": "raid-mega-2027-01-27",
+    "name": "Mega Steelix — Mega Raids",
+    "start": "2027-01-27",
+    "end": "2027-02-02",
+    "category": "raid",
+    "detail": "Monthly raid rotation reported by Leek Duck.",
+    "source": "https://leekduck.com/events/",
+    "poster": "/api/event-poster?id=raid-mega-2027-01-27",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "startTime": "06:00",
+    "endTime": "22:00",
+    "featuredPokemon": [
+      "Mega Steelix"
+    ]
+  },
+  {
+    "id": "raid-five-2027-01-27",
+    "name": "Reshiram — Five-Star Raids",
+    "start": "2027-01-27",
+    "end": "2027-02-02",
+    "category": "raid",
+    "detail": "Monthly five-star raid rotation reported by Leek Duck.",
+    "source": "https://leekduck.com/events/",
+    "poster": "/api/event-poster?id=raid-five-2027-01-27",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "startTime": "06:00",
+    "endTime": "22:00",
+    "featuredPokemon": [
+      "Reshiram"
+    ]
+  },
+  {
+    "id": "raid-hour-2027-01-27",
+    "name": "Reshiram — Raid Hour",
+    "start": "2027-01-27",
+    "end": "2027-01-27",
+    "category": "raid",
+    "detail": "Raid Hour listed by Leek Duck.",
+    "source": "https://leekduck.com/events/",
+    "poster": "/api/event-poster?id=raid-hour-2027-01-27",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "startTime": "18:00",
+    "endTime": "19:00",
+    "featuredPokemon": [
+      "Reshiram"
+    ]
+  },
+  {
+    "id": "shadow-palkia-jan-2027",
+    "name": "Shadow Palkia — Shadow Raids",
+    "start": "2027-01-06",
+    "end": "2027-02-02",
+    "category": "raid",
+    "detail": "Shadow Raid rotation reported by Leek Duck; actual availability depends on local raid schedule.",
+    "source": "https://leekduck.com/events/",
+    "poster": "/api/event-poster?id=shadow-palkia-jan-2027",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "startTime": "06:00",
+    "endTime": "22:00",
+    "featuredPokemon": [
+      "Shadow Palkia"
+    ]
+  },
+  {
+    "id": "spotlight-2027-01-07",
+    "name": "Machop Spotlight Hour",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "category": "event",
+    "detail": "Spotlight Hour listed by Leek Duck.",
+    "source": "https://leekduck.com/events/",
+    "poster": "/api/event-poster?id=spotlight-2027-01-07",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "startTime": "18:00",
+    "endTime": "19:00",
+    "featuredPokemon": [
+      "Machop"
+    ]
+  },
+  {
+    "id": "spotlight-2027-01-14",
+    "name": "Shroomish Spotlight Hour",
+    "start": "2027-01-14",
+    "end": "2027-01-14",
+    "category": "event",
+    "detail": "Spotlight Hour listed by Leek Duck.",
+    "source": "https://leekduck.com/events/",
+    "poster": "/api/event-poster?id=spotlight-2027-01-14",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "startTime": "18:00",
+    "endTime": "19:00",
+    "featuredPokemon": [
+      "Shroomish"
+    ]
+  },
+  {
+    "id": "spotlight-2027-01-21",
+    "name": "Goldeen, Remoraid, Finneon Spotlight Hour",
+    "start": "2027-01-21",
+    "end": "2027-01-21",
+    "category": "event",
+    "detail": "Spotlight Hour listed by Leek Duck.",
+    "source": "https://leekduck.com/events/",
+    "poster": "/api/event-poster?id=spotlight-2027-01-21",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "startTime": "18:00",
+    "endTime": "19:00",
+    "featuredPokemon": [
+      "Goldeen",
+      "Remoraid",
+      "Finneon"
+    ]
+  },
+  {
+    "id": "spotlight-2027-01-28",
+    "name": "Stunky Spotlight Hour",
+    "start": "2027-01-28",
+    "end": "2027-01-28",
+    "category": "event",
+    "detail": "Spotlight Hour listed by Leek Duck.",
+    "source": "https://leekduck.com/events/",
+    "poster": "/api/event-poster?id=spotlight-2027-01-28",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "startTime": "18:00",
+    "endTime": "19:00",
+    "featuredPokemon": [
+      "Stunky"
+    ]
+  },
+  {
+    "id": "gbl-daydream-2026-12-08",
+    "name": "GO Battle League: Great League: Mega Edition + Mountain Cup",
+    "start": "2026-12-08",
+    "end": "2026-12-15",
+    "category": "pvp",
+    "detail": "Rotation begins and ends at 1 PM PST (21:00 UTC).",
+    "source": "https://pokemongo.com/news/go-battle-league-daydream-destinations",
+    "poster": "/api/event-poster?id=gbl-daydream-2026-12-08",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "region": "Global",
+    "zone": "America/Los_Angeles",
+    "startTime": "13:00",
+    "endTime": "13:00"
+  },
+  {
+    "id": "gbl-daydream-2026-12-15",
+    "name": "GO Battle League: Ultra League: Mega Edition + Holiday Cup",
+    "start": "2026-12-15",
+    "end": "2026-12-22",
+    "category": "pvp",
+    "detail": "Rotation begins and ends at 1 PM PST (21:00 UTC).",
+    "source": "https://pokemongo.com/news/go-battle-league-daydream-destinations",
+    "poster": "/api/event-poster?id=gbl-daydream-2026-12-15",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "region": "Global",
+    "zone": "America/Los_Angeles",
+    "startTime": "13:00",
+    "endTime": "13:00"
+  },
+  {
+    "id": "gbl-daydream-2026-12-22",
+    "name": "GO Battle League: Master League: Mega Edition + Holiday Cup",
+    "start": "2026-12-22",
+    "end": "2026-12-29",
+    "category": "pvp",
+    "detail": "Rotation begins and ends at 1 PM PST (21:00 UTC). 4× Stardust from win rewards (excluding end-of-set rewards).",
+    "source": "https://pokemongo.com/news/go-battle-league-daydream-destinations",
+    "poster": "/api/event-poster?id=gbl-daydream-2026-12-22",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "region": "Global",
+    "zone": "America/Los_Angeles",
+    "startTime": "13:00",
+    "endTime": "13:00"
+  },
+  {
+    "id": "gbl-daydream-2026-12-29",
+    "name": "GO Battle League: Great, Ultra and Master League: Mega Edition",
+    "start": "2026-12-29",
+    "end": "2027-01-05",
+    "category": "pvp",
+    "detail": "Rotation begins and ends at 1 PM PST (21:00 UTC). 4× Stardust from win rewards (excluding end-of-set rewards).",
+    "source": "https://pokemongo.com/news/go-battle-league-daydream-destinations",
+    "poster": "/api/event-poster?id=gbl-daydream-2026-12-29",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "region": "Global",
+    "zone": "America/Los_Angeles",
+    "startTime": "13:00",
+    "endTime": "13:00"
+  },
+  {
+    "id": "gbl-daydream-2027-01-05",
+    "name": "GO Battle League: Great League: Mega Edition + Fighting Cup",
+    "start": "2027-01-05",
+    "end": "2027-01-12",
+    "category": "pvp",
+    "detail": "Rotation begins and ends at 1 PM PST (21:00 UTC).",
+    "source": "https://pokemongo.com/news/go-battle-league-daydream-destinations",
+    "poster": "/api/event-poster?id=gbl-daydream-2027-01-05",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "region": "Global",
+    "zone": "America/Los_Angeles",
+    "startTime": "13:00",
+    "endTime": "13:00"
+  },
+  {
+    "id": "gbl-daydream-2027-01-12",
+    "name": "GO Battle League: Ultra League: Mega Edition + Jungle Cup",
+    "start": "2027-01-12",
+    "end": "2027-01-19",
+    "category": "pvp",
+    "detail": "Rotation begins and ends at 1 PM PST (21:00 UTC).",
+    "source": "https://pokemongo.com/news/go-battle-league-daydream-destinations",
+    "poster": "/api/event-poster?id=gbl-daydream-2027-01-12",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "region": "Global",
+    "zone": "America/Los_Angeles",
+    "startTime": "13:00",
+    "endTime": "13:00"
+  },
+  {
+    "id": "gbl-daydream-2027-01-19",
+    "name": "GO Battle League: Master League: Mega Edition + Master League",
+    "start": "2027-01-19",
+    "end": "2027-01-26",
+    "category": "pvp",
+    "detail": "Rotation begins and ends at 1 PM PST (21:00 UTC). 4× Stardust from win rewards (excluding end-of-set rewards).",
+    "source": "https://pokemongo.com/news/go-battle-league-daydream-destinations",
+    "poster": "/api/event-poster?id=gbl-daydream-2027-01-19",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "region": "Global",
+    "zone": "America/Los_Angeles",
+    "startTime": "13:00",
+    "endTime": "13:00"
+  },
+  {
+    "id": "gbl-daydream-2027-01-26",
+    "name": "GO Battle League: Great, Ultra and Master League: Mega Edition",
+    "start": "2027-01-26",
+    "end": "2027-02-02",
+    "category": "pvp",
+    "detail": "Rotation begins and ends at 1 PM PST (21:00 UTC). 4× Stardust from win rewards (excluding end-of-set rewards).",
+    "source": "https://pokemongo.com/news/go-battle-league-daydream-destinations",
+    "poster": "/api/event-poster?id=gbl-daydream-2027-01-26",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "region": "Global",
+    "zone": "America/Los_Angeles",
+    "startTime": "13:00",
+    "endTime": "13:00"
+  },
+  {
+    "id": "gbl-daydream-2027-02-02",
+    "name": "GO Battle League: Great League: Mega Edition + Master League",
+    "start": "2027-02-02",
+    "end": "2027-02-09",
+    "category": "pvp",
+    "detail": "Rotation begins and ends at 1 PM PST (21:00 UTC).",
+    "source": "https://pokemongo.com/news/go-battle-league-daydream-destinations",
+    "poster": "/api/event-poster?id=gbl-daydream-2027-02-02",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "region": "Global",
+    "zone": "America/Los_Angeles",
+    "startTime": "13:00",
+    "endTime": "13:00"
+  },
+  {
+    "id": "gbl-daydream-2027-02-09",
+    "name": "GO Battle League: Ultra League: Mega Edition + Love Cup + 2027 GO EUIC Cup",
+    "start": "2027-02-09",
+    "end": "2027-02-16",
+    "category": "pvp",
+    "detail": "Rotation begins and ends at 1 PM PST (21:00 UTC).",
+    "source": "https://pokemongo.com/news/go-battle-league-daydream-destinations",
+    "poster": "/api/event-poster?id=gbl-daydream-2027-02-09",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "region": "Global",
+    "zone": "America/Los_Angeles",
+    "startTime": "13:00",
+    "endTime": "13:00"
+  },
+  {
+    "id": "gbl-daydream-2027-02-16",
+    "name": "GO Battle League: Master League: Mega Edition + Mega Catch Cup + 2027 GO EUIC Cup",
+    "start": "2027-02-16",
+    "end": "2027-02-23",
+    "category": "pvp",
+    "detail": "Rotation begins and ends at 1 PM PST (21:00 UTC). 4× Stardust from win rewards (excluding end-of-set rewards).",
+    "source": "https://pokemongo.com/news/go-battle-league-daydream-destinations",
+    "poster": "/api/event-poster?id=gbl-daydream-2027-02-16",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "region": "Global",
+    "zone": "America/Los_Angeles",
+    "startTime": "13:00",
+    "endTime": "13:00"
+  },
+  {
+    "id": "gbl-daydream-2027-02-23",
+    "name": "GO Battle League: Great, Ultra and Master League: Mega Edition + Mega Catch Cup",
+    "start": "2027-02-23",
+    "end": "2027-03-02",
+    "category": "pvp",
+    "detail": "Rotation begins and ends at 1 PM PST (21:00 UTC). 4× Stardust from win rewards (excluding end-of-set rewards).",
+    "source": "https://pokemongo.com/news/go-battle-league-daydream-destinations",
+    "poster": "/api/event-poster?id=gbl-daydream-2027-02-23",
+    "posterType": "custom",
+    "confirmation": "confirmed",
+    "region": "Global",
+    "zone": "America/Los_Angeles",
+    "startTime": "13:00",
+    "endTime": "13:00"
   }
 ]
