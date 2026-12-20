@@ -5078,9 +5078,9 @@
     "end": "2027-01-09",
     "name": "Froslass Super Mega Raid Day",
     "category": "raid",
-    "detail": "Mega Froslass debuts in Super Mega Raids. Increased shiny Froslass chance, up to six free Raid Passes, Mega Level 1 unlocked for caught Froslass; optional paid ticket and free Timed Research.",
+    "detail": "Mega Froslass debuts in Super Mega Raids; shiny chance increased, up to six free Raid Passes and caught Froslass has Mega Level 1 unlocked. Super Max Level becomes available; Mega Froslass learns Ice-type Weather Ball+ (50 PvP / 125 raid base power, grows with Mega Level). Global Challenge determines Jan 11–24 bonuses for Weather Ball+ power outside GBL and Super Max CP. Free Timed Research rewards Premium Battle Pass and Houndoom; optional US$4.99 ticket grants up to 14 Raid Passes, increased Rare Candy XL chance and +5,000 XP and Stardust from Super Mega Raids. Remote Raid limit 20 Jan 8 4 PM–Jan 9 8 PM PST.",
     "source": "https://pokemongo.com/news/froslass-super-mega-raid-day-2027",
-    "poster": "/api/event-poster?id=schedule-2027-01-09-super-mega-raid-day",
+    "poster": "/posters/AlfaMitsu-Froslass-Super-Mega-Raid-Day.webp",
     "posterType": "custom",
     "startTime": "14:00",
     "endTime": "17:00",
@@ -5124,9 +5124,11 @@
     "name": "Charcadet Community Day",
     "category": "community-day",
     "featuredPokemon": [
-      "Charcadet"
+      "Charcadet",
+      "Armarouge",
+      "Ceruledge"
     ],
-    "detail": "Confirmed Charcadet Community Day, 2–5 PM local; 3× catch Stardust, 2× catch Candy, increased shiny chance. Evolve by 9 PM local for Armor Cannon (Armarouge) or Bitter Blade (Ceruledge).",
+    "detail": "Confirmed 2–5 PM local; 3× catch Stardust, 2× catch Candy, double Candy XL chance for level 31+, increased shiny chance and possible Special Backgrounds. Evolve by 9 PM local for Armor Cannon (Armarouge) or Bitter Blade (Ceruledge). Temporary evolution requirement until 9 PM: defeat 3 Psychic-type Pokémon with Charcadet as buddy for Armarouge or 3 Ghost-types for Ceruledge. Regular Lures, up to two Special Trades and half trade Stardust last until 9 PM. Optional US$1.99 Special Research.",
     "source": "https://pokemongo.com/news/communityday-january-2027-charcadet",
     "poster": "/api/event-poster?id=schedule-2027-01-16-charcadet-community-day",
     "posterType": "custom",
@@ -5283,7 +5285,7 @@
     "name": "Pokémon GO Tour: Alola — Global",
     "category": "event",
     "endTime": "18:00",
-    "detail": "Feb 27–28, 10 AM–6 PM local each day. Free participation; optional ticket includes Shiny Poipole Masterwork Research (no expiration), increased shiny chance and other bonuses. Type: Null and Silvally debut; Type: Null in five-star raids.",
+    "detail": "Feb 27–28, 10 AM–6 PM local each day. Free participation; optional ticket includes Shiny Poipole Masterwork Research (no expiration), increased shiny chance and other bonuses. Type: Null and Silvally debut; Type: Null in five-star raids. Shiny Type: Null may appear in five-star raids; evolve using 50 Type: Null Candy after earning 20 buddy hearts. Memory Shards can be exchanged for type-changing Memory Discs; Silvally learns Multi-Attack with a type-matching catch bonus and stronger raids against Ultra Beasts and Necrozma. All Trainers can earn Memory Shards from Feb 22 and access Type: Null Special Research beginning Feb 22 at 10 AM local in preparation for GO Tour; global event Feb 27–28. From Mar 1 at 10 AM local, the research is awarded to Trainers level 33 or higher.",
     "source": "https://www.pokemongo.com/en/gotour/global",
     "poster": "/api/event-poster?id=schedule-2027-02-27-go-tour-alola-global",
     "posterType": "custom",
@@ -6752,11 +6754,15 @@
     "category": "event",
     "confirmation": "confirmed",
     "source": "https://www.pokemongo.com/en/gotour/kaohsiung",
-    "detail": "Ticketed gameplay at Love River Bay and Pier-2 Art Center, 9 AM–5 PM daily; only on the date and in the area specified by your ticket.",
+    "detail": "Ticketed gameplay at Love River Bay and Pier-2 Art Center, 9 AM–5 PM daily; only on the date and in the area specified by your ticket. Ticket holders have early access to Type: Null Special Research and Memory Shards. Shiny Type: Null may appear in five-star raids; evolve using 50 Type: Null Candy after earning 20 buddy hearts. Memory Shards can be exchanged for type-changing Memory Discs; Silvally learns Multi-Attack with a type-matching catch bonus and stronger raids against Ultra Beasts and Necrozma.",
     "poster": "/api/event-poster?id=tour-alola-kaohsiung-2027",
     "posterType": "generated",
     "startTime": "09:00",
-    "endTime": "17:00"
+    "endTime": "17:00",
+    "featuredPokemon": [
+      "Type: Null",
+      "Silvally"
+    ]
   },
   {
     "id": "tour-alola-los-angeles-2027",
@@ -6767,11 +6773,15 @@
     "category": "event",
     "confirmation": "confirmed",
     "source": "https://www.pokemongo.com/en/gotour/losangeles",
-    "detail": "Ticketed gameplay at Rose Bowl Stadium and Brookside Golf Course, 9 AM–5 PM daily; only on the date and in the area specified by your ticket.",
+    "detail": "Ticketed gameplay at Rose Bowl Stadium and Brookside Golf Course, 9 AM–5 PM daily; only on the date and in the area specified by your ticket. Ticket holders have early access to Type: Null Special Research and Memory Shards. Shiny Type: Null may appear in five-star raids; evolve using 50 Type: Null Candy after earning 20 buddy hearts. Memory Shards can be exchanged for type-changing Memory Discs; Silvally learns Multi-Attack with a type-matching catch bonus and stronger raids against Ultra Beasts and Necrozma.",
     "poster": "/api/event-poster?id=tour-alola-los-angeles-2027",
     "posterType": "generated",
     "startTime": "09:00",
-    "endTime": "17:00"
+    "endTime": "17:00",
+    "featuredPokemon": [
+      "Type: Null",
+      "Silvally"
+    ]
   },
   {
     "id": "mall-exploration-sm-moa-2026",
@@ -6917,11 +6927,19 @@
     "start": "2027-01-19",
     "end": "2027-01-25",
     "category": "event",
-    "detail": "Official January update names Gone Fishing; Jan 19–25 reported by Leek Duck. Exact times are provisional and details await an official event article.",
-    "source": "https://leekduck.com/events/gone-fishing-2027/",
-    "poster": "/api/event-poster?id=gone-fishing-2027",
+    "detail": "Wishiwashi debuts via Party Play encounters; Shiny Tatsugiri debuts. In Trainer Battles Wishiwashi changes to School Form at 25% HP or higher (+1 Attack and Defense), otherwise Solo Form. One-star raids: Curly Tatsugiri (Europe, Middle East, Africa), Droopy (Americas), Stretchy (Asia-Pacific); three-star raids: Pyukumuku and Dondozo. Event GO Pass Rank 1: double Rainy Lure duration (Deluxe also doubles raid win XP); Rank 20: double XP for Nice Throws or better. GO Points uncapped Jan 23 10 AM–Jan 25 8 PM; claim rewards by Jan 27 8 PM local.",
+    "source": "https://pokemongo.com/news/gone-fishing-2027",
+    "poster": "/posters/AlfaMitsu-Gone-Fishing-2027.webp",
     "posterType": "custom",
-    "confirmation": "unconfirmed"
+    "confirmation": "confirmed",
+    "startTime": "10:00",
+    "endTime": "20:00",
+    "featuredPokemon": [
+      "Wishiwashi",
+      "Tatsugiri",
+      "Pyukumuku",
+      "Dondozo"
+    ]
   },
   {
     "id": "go-pass-december-2026",
@@ -6956,7 +6974,8 @@
       "Meowth",
       "Chatot",
       "Lucario"
-    ]
+    ],
+    "endTime": "23:59"
   },
   {
     "id": "adidas-pokemon-research-2026",
@@ -6971,7 +6990,10 @@
     "confirmation": "confirmed",
     "featuredPokemon": [
       "Lucario"
-    ]
+    ],
+    "endTime": "20:00",
+    "zone": "Location-specific (participating stores worldwide)",
+    "region": "Participating stores worldwide"
   },
   {
     "id": "holiday-gift-research-2026",
@@ -7393,7 +7415,7 @@
   },
   {
     "id": "gbl-daydream-2026-12-08",
-    "name": "GO Battle League: Great League: Mega Edition + Mountain Cup",
+    "name": "GO Battle League: Great League: Mega Edition + Mountain Cup: Great League Edition",
     "start": "2026-12-08",
     "end": "2026-12-15",
     "category": "pvp",
@@ -7409,7 +7431,7 @@
   },
   {
     "id": "gbl-daydream-2026-12-15",
-    "name": "GO Battle League: Ultra League: Mega Edition + Holiday Cup",
+    "name": "GO Battle League: Ultra League: Mega Edition + Holiday Cup: Great League Edition",
     "start": "2026-12-15",
     "end": "2026-12-22",
     "category": "pvp",
@@ -7425,7 +7447,7 @@
   },
   {
     "id": "gbl-daydream-2026-12-22",
-    "name": "GO Battle League: Master League: Mega Edition + Holiday Cup",
+    "name": "GO Battle League: Master League: Mega Edition + Holiday Cup: Great League Edition",
     "start": "2026-12-22",
     "end": "2026-12-29",
     "category": "pvp",
@@ -7457,7 +7479,7 @@
   },
   {
     "id": "gbl-daydream-2027-01-05",
-    "name": "GO Battle League: Great League: Mega Edition + Fighting Cup",
+    "name": "GO Battle League: Great League: Mega Edition + Fighting Cup: Great League Edition",
     "start": "2027-01-05",
     "end": "2027-01-12",
     "category": "pvp",
@@ -7473,7 +7495,7 @@
   },
   {
     "id": "gbl-daydream-2027-01-12",
-    "name": "GO Battle League: Ultra League: Mega Edition + Jungle Cup",
+    "name": "GO Battle League: Ultra League: Mega Edition + Jungle Cup: Great League Edition",
     "start": "2027-01-12",
     "end": "2027-01-19",
     "category": "pvp",
@@ -7537,7 +7559,7 @@
   },
   {
     "id": "gbl-daydream-2027-02-09",
-    "name": "GO Battle League: Ultra League: Mega Edition + Love Cup + 2027 GO EUIC Cup",
+    "name": "GO Battle League: Ultra League: Mega Edition + Love Cup: Great League Edition + 2027 GO EUIC Cup",
     "start": "2027-02-09",
     "end": "2027-02-16",
     "category": "pvp",
@@ -7553,7 +7575,7 @@
   },
   {
     "id": "gbl-daydream-2027-02-16",
-    "name": "GO Battle League: Master League: Mega Edition + Mega Catch Cup + 2027 GO EUIC Cup",
+    "name": "GO Battle League: Master League: Mega Edition + Mega Catch Cup: Great League Edition + 2027 GO EUIC Cup",
     "start": "2027-02-16",
     "end": "2027-02-23",
     "category": "pvp",
@@ -7569,7 +7591,7 @@
   },
   {
     "id": "gbl-daydream-2027-02-23",
-    "name": "GO Battle League: Great, Ultra and Master League: Mega Edition + Mega Catch Cup",
+    "name": "GO Battle League: Great, Ultra and Master League: Mega Edition + Mega Catch Cup: Great League Edition",
     "start": "2027-02-23",
     "end": "2027-03-02",
     "category": "pvp",
@@ -7582,5 +7604,42 @@
     "zone": "America/Los_Angeles",
     "startTime": "13:00",
     "endTime": "13:00"
+  },
+  {
+    "id": "go-pass-january-2027",
+    "name": "GO Pass: January",
+    "start": "2027-01-05",
+    "end": "2027-02-02",
+    "startTime": "10:00",
+    "endTime": "10:00",
+    "category": "event",
+    "region": "Global",
+    "confirmation": "confirmed",
+    "source": "https://pokemongo.com/news/go-pass-january-2027",
+    "featuredPokemon": [
+      "Reshiram"
+    ],
+    "detail": "Reshiram (shiny possible); Deluxe final reward is a Lucky Trinket. No daily GO Points cap Jan 30–31. Claim rewards by Feb 4 at 10 AM; use Lucky Trinket by Feb 7 at 11:59 PM (local time). Rank 1: increased Friendship XP and double Friendship raid damage. Rank 25: expanded Gift limits (higher with Deluxe). Rank 50: double Daily Adventure Incense duration. Rank 75: increased Egg-hatching XP and Stardust; the official announcement does not specify the exact multiplier shown in the poster.",
+    "poster": "/posters/AlfaMitsu-GO-Pass-January-2027.webp",
+    "posterType": "custom"
+  },
+  {
+    "id": "inteleon-makeup-2027-01-17",
+    "name": "Gigantamax Inteleon Max Battle Day — Regional Makeup",
+    "start": "2027-01-17",
+    "end": "2027-01-17",
+    "startTime": "14:00",
+    "endTime": "17:00",
+    "category": "event",
+    "region": "GMT+8 to GMT+14",
+    "zone": "Location-specific (GMT+8 to GMT+14)",
+    "confirmation": "confirmed",
+    "source": "https://pokemongo.com/news/gmax-inteleon-returns",
+    "featuredPokemon": [
+      "Gigantamax Inteleon"
+    ],
+    "poster": "/api/event-poster?id=inteleon-makeup-2027-01-17",
+    "posterType": "generated",
+    "detail": "Makeup for affected regions only: GMT+8 to GMT+14, including the Philippines; 2–5 PM local. Max Particle cap 1,600; 8× particles from Power Spots, more and faster-refreshing Power Spots, three Special Trades. Midnight–5 PM local: double exploration particles and quarter exploration distance after collecting available Nearby particles. Remote Raid daily limit 20 from Jan 16 4 PM to Jan 17 1 AM PST. Original paid ticket holders in affected regions automatically receive the ticket and associated research; no new tickets sold."
   }
 ]

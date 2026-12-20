@@ -30,7 +30,7 @@ test('regional corrections respect official dates and venues',()=>{
  assert.equal(lookup('schedule-2026-12-11-ana-blue-pokemon-jet').startTime,'13:00');
  assert.equal(lookup('ev059').startTime,'17:00');
  assert.equal(lookup('ev060').confirmation,'unconfirmed');
- assert.equal(lookup('gone-fishing-2027').confirmation,'unconfirmed');
+ assert.equal(lookup('gone-fishing-2027').confirmation,'confirmed');
  assert.equal(lookup('ev049').startTime,undefined);
 });
 test('all event IDs are unique and active replacement links valid',()=>{
